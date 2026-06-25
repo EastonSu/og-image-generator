@@ -1,0 +1,108 @@
+{
+  "id": "rust",
+  "slug": "rust",
+  "seo": {
+    "title": "Rust OG Image Generator - Create Social Cards for Rust Projects",
+    "description": "Generate professional Open Graph images for Rust projects. Create stunning social cards with Rust logo, safe code examples, and modern themes.",
+    "keywords": [
+      "rust og image generator",
+      "rust social card",
+      "rust open graph image",
+      "rust twitter card",
+      "rust meta image"
+    ]
+  },
+  "tech": {
+    "name": "Rust",
+    "fullName": "Rust",
+    "category": "language",
+    "icon": "rust",
+    "color": "#000000",
+    "website": "https://www.rust-lang.org",
+    "github": "https://github.com/rust-lang/rust"
+  },
+  "content": {
+    "headline": "Design Professional OG Images for Rust Projects",
+    "subheadline": "Create powerful social cards that showcase memory-safe systems programming",
+    "introduction": "Rust has rapidly gained adoption as the language for building reliable, high-performance systems software with memory safety guarantees. Loved by developers for its powerful type system, ownership model, and fearless concurrency, Rust is being used everywhere from web browsers and operating systems to embedded devices and WebAssembly. When sharing Rust tutorials, crate announcements, async programming guides, or systems programming insights, compelling OG images help your content reach the passionate Rust community.\n\nOur Rust OG Image Generator features the iconic Rust gear logo, themes optimized for showcasing Rust's expressive syntax and powerful type system, and templates perfect for demonstrating ownership, borrowing, and lifetimes. Whether you're writing about async/await in Tokio, building web APIs with Axum or Actix, creating CLI tools, or exploring unsafe Rust, create images that resonate with Rustaceans and stand out in social feeds.",
+    "useCases": [
+      {
+        "title": "Systems Programming",
+        "description": "Create engaging cover images for low-level programming tutorials, memory management guides, and systems software development in Rust.",
+        "icon": "Cpu"
+      },
+      {
+        "title": "Web Development",
+        "description": "Generate professional cards for Rust web frameworks like Axum, Actix, Rocket, and full-stack Rust application showcases.",
+        "icon": "Server"
+      },
+      {
+        "title": "Crate Announcements",
+        "description": "Design eye-catching thumbnails for Rust crate releases, library documentation, and open source package announcements on crates.io.",
+        "icon": "Package"
+      },
+      {
+        "title": "Async & Concurrency",
+        "description": "Share async/await patterns, Tokio tutorials, concurrent programming guides, and fearless concurrency examples with compelling images.",
+        "icon": "Zap"
+      }
+    ],
+    "features": [
+      {
+        "title": "Official Rust Branding",
+        "description": "Pre-loaded Rust logo with authentic black coloring that matches official brand guidelines, instantly recognizable to the Rust community."
+      },
+      {
+        "title": "Ownership Syntax Support",
+        "description": "Beautiful highlighting for Rust's unique features including ownership, borrowing, lifetimes, traits, macros, and pattern matching."
+      },
+      {
+        "title": "Modern Dark Themes",
+        "description": "Curated themes that complement Rust's sophisticated syntax and make complex type signatures readable at social preview sizes."
+      },
+      {
+        "title": "Full Stack Integration",
+        "description": "Easily add WebAssembly, Tokio, PostgreSQL, Docker, or TypeScript icons to show your complete Rust technology stack."
+      }
+    ],
+    "codeExample": {
+      "language": "rust",
+      "filename": "server.rs",
+      "code": "use axum::{\n    routing::get,\n    Router, Json,\n};\n\n#[derive(serde::Serialize)]\nstruct User {\n    id: u64,\n    name: String,\n}\n\nasync fn get_user(Path(id): Path<u64>) -> Json<User> {\n    let user = db::find_user(id).await;\n    Json(user)\n}\n\n#[tokio::main]\nasync fn main() {\n    let app = Router::new().route(\"/users/:id\", get(get_user));\n    axum::Server::bind(&\"0.0.0.0:3000\".parse().unwrap())\n        .serve(app.into_make_service())\n        .await\n        .unwrap();\n}",
+      "description": "An async Rust web server using Axum framework with type-safe routing"
+    },
+    "faqs": [
+      {
+        "question": "How do I showcase Rust's ownership and borrowing?",
+        "answer": "Use the 'Code Snippet' template with focused examples demonstrating ownership transfer, borrowing, or lifetime annotations. Keep examples clear and concise (10-15 lines). The syntax highlighter beautifully renders Rust's unique symbols (&, &mut, 'lifetime) making ownership patterns visible."
+      },
+      {
+        "question": "What template works best for crate documentation?",
+        "answer": "For crate announcements, the 'Minimalist' template puts focus on your crate name and key value proposition. Add the Rust logo prominently. For API showcases, use 'Code Snippet' to demonstrate usage. Consider adding the crates.io link in your social post."
+      },
+      {
+        "question": "Can I display async Rust code effectively?",
+        "answer": "Absolutely! Use Rust syntax highlighting with .rs extension. The highlighter properly renders async/await keywords, Future types, and Tokio patterns. For async tutorials, show practical examples like async handlers or concurrent operations rather than complex type signatures."
+      },
+      {
+        "question": "How should I represent WebAssembly content?",
+        "answer": "For Rust + WebAssembly content, add the WebAssembly icon alongside Rust. Use the 'Split' template to show Rust code on one side and describe the wasm use case on the other. The 'Code Snippet' template works great for wasm-bindgen examples."
+      }
+    ],
+    "relatedTechs": ["docker", "postgresql", "typescript", "go", "kubernetes", "nodejs"]
+  },
+  "preset": {
+    "template": "code-snippet",
+    "theme": "midnight",
+    "sampleTitle": "Building Safe Systems with Rust",
+    "sampleSubtitle": "Memory safety without garbage collection",
+    "sampleCode": "fn process_data(data: &[u8]) -> Result<Vec<u8>, Error> {\n    data.iter()\n        .filter(|&&b| b != 0)\n        .map(|&b| b * 2)\n        .collect()\n}"
+  },
+  "meta": {
+    "priority": 1,
+    "searchVolume": 1800,
+    "status": "published",
+    "createdAt": "2025-12-14",
+    "updatedAt": "2025-12-14"
+  }
+}

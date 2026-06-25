@@ -1,0 +1,108 @@
+{
+  "id": "graphql",
+  "slug": "graphql",
+  "seo": {
+    "title": "GraphQL OG Image Generator - Create Social Cards for GraphQL Projects",
+    "description": "Generate beautiful Open Graph images for GraphQL APIs. Create professional social cards with GraphQL logo, schema definitions, and modern themes.",
+    "keywords": [
+      "graphql og image generator",
+      "graphql social card",
+      "graphql open graph",
+      "graphql twitter card",
+      "graphql meta image"
+    ]
+  },
+  "tech": {
+    "name": "GraphQL",
+    "fullName": "GraphQL",
+    "category": "backend",
+    "icon": "graphql",
+    "color": "#E10098",
+    "website": "https://graphql.org",
+    "github": "https://github.com/graphql/graphql-spec"
+  },
+  "content": {
+    "headline": "Design Professional OG Images for GraphQL APIs",
+    "subheadline": "Create vibrant social cards that showcase your query language expertise",
+    "introduction": "GraphQL has revolutionized how we build and consume APIs, offering a more flexible and efficient alternative to traditional REST. With its strongly-typed schema system, precise data fetching, and powerful developer tools, GraphQL has been adopted by companies like Facebook, GitHub, Shopify, and thousands of modern applications. When sharing GraphQL tutorials, API documentation, schema designs, or resolver implementations, compelling OG images can significantly boost engagement and help your content reach the right developer audience.\n\nOur GraphQL OG Image Generator features the distinctive pink GraphQL logo, color schemes that match the framework's vibrant brand identity, and templates optimized for displaying schema definitions, queries, mutations, and resolver code. Whether you're writing about schema design patterns, discussing Apollo Client integration, sharing code-first vs schema-first approaches, or announcing GraphQL API launches, create images that capture GraphQL's modern, developer-friendly aesthetic.",
+    "useCases": [
+      {
+        "title": "API Documentation",
+        "description": "Create professional cover images for GraphQL API docs, schema references, and query examples that help developers understand your API quickly.",
+        "icon": "FileText"
+      },
+      {
+        "title": "Schema Design Guides",
+        "description": "Generate engaging cards for content about schema design patterns, type systems, interfaces, unions, and GraphQL best practices.",
+        "icon": "Code"
+      },
+      {
+        "title": "Client Integration",
+        "description": "Design thumbnails for tutorials covering Apollo Client, Relay, URQL, or React Query with GraphQL in modern frontend applications.",
+        "icon": "Layers"
+      },
+      {
+        "title": "Server Implementations",
+        "description": "Showcase GraphQL server setups with Apollo Server, GraphQL Yoga, Hasura, or AWS AppSync with professional branded images.",
+        "icon": "Server"
+      }
+    ],
+    "features": [
+      {
+        "title": "Official GraphQL Branding",
+        "description": "Pre-configured with GraphQL's signature pink (#E10098) and complementary colors that match the official brand guidelines and community aesthetics."
+      },
+      {
+        "title": "Schema Syntax Highlighting",
+        "description": "Beautiful highlighting for GraphQL schemas, queries, mutations, and subscriptions with proper type coloring and structure visualization."
+      },
+      {
+        "title": "Vibrant Color Themes",
+        "description": "Curated themes with bold, energetic gradients that capture GraphQL's modern identity and make your API content visually striking."
+      },
+      {
+        "title": "Full Stack Support",
+        "description": "Easily combine with React, Node.js, TypeScript, Apollo, or database icons to show the complete stack behind your GraphQL implementations."
+      }
+    ],
+    "codeExample": {
+      "language": "graphql",
+      "filename": "schema.graphql",
+      "code": "type Query {\n  user(id: ID!): User\n  posts(limit: Int = 10): [Post!]!\n}\n\ntype User {\n  id: ID!\n  name: String!\n  email: String!\n  posts: [Post!]!\n}\n\ntype Post {\n  id: ID!\n  title: String!\n  content: String!\n  author: User!\n  createdAt: DateTime!\n}",
+      "description": "A GraphQL schema demonstrating type definitions, relationships, and query structure"
+    },
+    "faqs": [
+      {
+        "question": "How do I showcase both schema and resolver code?",
+        "answer": "For schema-focused content, use GraphQL syntax highlighting with .graphql extension. For resolvers, use TypeScript or JavaScript highlighting. The 'Split' template works great to show schema on one side and corresponding resolver implementation on the other, giving viewers the complete picture."
+      },
+      {
+        "question": "What template is best for GraphQL API announcements?",
+        "answer": "For API launches, the 'Minimalist' template puts focus on your API name and value proposition. Add the GraphQL icon prominently, and consider including secondary icons for your backend stack (Node.js, PostgreSQL, etc.) to show what powers your API."
+      },
+      {
+        "question": "Can I display complex GraphQL queries?",
+        "answer": "Yes! Use the 'Code Snippet' template for query examples. For complex queries with multiple fields, fragments, or directives, keep the example focused on the most interesting parts (8-15 lines) to maintain readability at social media preview sizes."
+      },
+      {
+        "question": "How should I represent Apollo or Relay content?",
+        "answer": "Add the Apollo or Relay icon as a secondary icon alongside GraphQL. For client-side code (useQuery, useMutation hooks), use TypeScript/JavaScript highlighting. This helps viewers immediately understand you're covering client-side GraphQL integration."
+      }
+    ],
+    "relatedTechs": ["typescript", "nodejs", "react", "vue", "postgresql", "nextjs"]
+  },
+  "preset": {
+    "template": "code-snippet",
+    "theme": "sunset",
+    "sampleTitle": "Building Modern APIs with GraphQL",
+    "sampleSubtitle": "Type-safe queries for efficient data fetching",
+    "sampleCode": "query GetUser($id: ID!) {\n  user(id: $id) {\n    name\n    email\n    posts {\n      title\n    }\n  }\n}"
+  },
+  "meta": {
+    "priority": 1,
+    "searchVolume": 1900,
+    "status": "published",
+    "createdAt": "2025-12-14",
+    "updatedAt": "2025-12-14"
+  }
+}

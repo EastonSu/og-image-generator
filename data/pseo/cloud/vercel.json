@@ -1,0 +1,108 @@
+{
+  "id": "vercel",
+  "slug": "vercel",
+  "seo": {
+    "title": "Vercel OG Image Generator - Create Social Cards for Vercel Projects",
+    "description": "Generate professional Open Graph images for Vercel deployments. Create stunning social cards with Vercel logo, Next.js apps, and modern themes.",
+    "keywords": [
+      "vercel og image generator",
+      "vercel social card",
+      "vercel open graph",
+      "vercel twitter card",
+      "vercel meta image"
+    ]
+  },
+  "tech": {
+    "name": "Vercel",
+    "fullName": "Vercel",
+    "category": "cloud",
+    "icon": "vercel",
+    "color": "#000000",
+    "website": "https://vercel.com",
+    "github": "https://github.com/vercel"
+  },
+  "content": {
+    "headline": "Design Professional OG Images for Vercel Deployments",
+    "subheadline": "Create sleek social cards for the platform for frontend developers",
+    "introduction": "Vercel has become the premier platform for deploying modern web applications, offering zero-configuration deployments, automatic previews, and global edge network delivery. As the creators of Next.js, Vercel provides the best-in-class experience for React and frontend frameworks with instant Git integration and serverless functions. When sharing Vercel deployment guides, Next.js tutorials, edge function implementations, or platform features, professional OG images help attract frontend developers and boost content engagement.\n\nOur Vercel OG Image Generator features the sleek black Vercel triangle logo, themes optimized for modern frontend code and configuration files, and templates perfect for showcasing deployments and serverless functions. Whether you're writing about preview deployments, edge functions, Next.js on Vercel, monorepo setups, or platform analytics, create images that resonate with the Vercel community and reflect the platform's modern aesthetic.",
+    "useCases": [
+      {
+        "title": "Deployment Guides",
+        "description": "Create compelling cover images for Git integration tutorials, preview deployments, production optimization, and CI/CD workflow guides.",
+        "icon": "Rocket"
+      },
+      {
+        "title": "Edge Functions",
+        "description": "Generate professional cards for edge function tutorials, middleware patterns, geolocation features, and serverless API implementation.",
+        "icon": "Zap"
+      },
+      {
+        "title": "Next.js on Vercel",
+        "description": "Design engaging thumbnails for Next.js deployment best practices, ISR strategies, image optimization, and Vercel-specific features.",
+        "icon": "Code"
+      },
+      {
+        "title": "Platform Features",
+        "description": "Share guides about Analytics, Speed Insights, Web Vitals monitoring, and Vercel platform capabilities with eye-catching images.",
+        "icon": "BarChart"
+      }
+    ],
+    "features": [
+      {
+        "title": "Official Vercel Branding",
+        "description": "Pre-loaded triangle logo with the signature black (#000) that matches official brand guidelines, reflecting Vercel's minimalist, modern identity."
+      },
+      {
+        "title": "Edge Function Support",
+        "description": "Beautiful highlighting for edge function code, middleware implementations, and serverless API patterns optimized for Vercel's runtime."
+      },
+      {
+        "title": "Modern Minimalist Themes",
+        "description": "Curated themes with clean aesthetics matching Vercel's design philosophy, perfect for frontend code and configuration examples."
+      },
+      {
+        "title": "Frontend Stack Integration",
+        "description": "Easily add Next.js, React, TypeScript, Tailwind CSS, or Prisma icons to show your complete Vercel-deployed application stack."
+      }
+    ],
+    "codeExample": {
+      "language": "typescript",
+      "filename": "middleware.ts",
+      "code": "import { NextResponse } from 'next/server'\nimport type { NextRequest } from 'next/server'\n\nexport function middleware(request: NextRequest) {\n  const country = request.geo?.country || 'US'\n  \n  // Redirect based on geolocation\n  if (country === 'GB') {\n    return NextResponse.redirect(\n      new URL('/uk', request.url)\n    )\n  }\n  \n  return NextResponse.next()\n}\n\nexport const config = {\n  matcher: '/'\n}",
+      "description": "A Next.js edge middleware using geolocation for country-based routing on Vercel"
+    },
+    "faqs": [
+      {
+        "question": "How do I showcase Vercel deployment configurations?",
+        "answer": "Use the 'Code Snippet' template with JSON highlighting for vercel.json configurations or TypeScript for next.config.js. Keep examples focused on key settings (redirects, headers, edge config). The clean syntax highlighting makes configuration patterns very readable."
+      },
+      {
+        "question": "What template works best for Next.js on Vercel content?",
+        "answer": "For Next.js deployment content, add both Next.js and Vercel icons prominently. Use 'Code Snippet' to show Next.js code (Server Components, API routes) or Vercel-specific configurations. Mention both technologies clearly in your title for proper context."
+      },
+      {
+        "question": "Can I create images for edge function tutorials?",
+        "answer": "Absolutely! Use TypeScript highlighting for edge functions and middleware code. Show practical examples like geolocation, A/B testing, or authentication at the edge. The 'Code Snippet' template works great for demonstrating edge runtime APIs and patterns."
+      },
+      {
+        "question": "How should I represent monorepo deployments?",
+        "answer": "For monorepo content, use Vercel branding and show relevant configuration (vercel.json, turbo.json, or workspace setup). Use 'Banner' template to describe the architecture, or 'Code Snippet' for configuration examples. Mention 'Turborepo' or your monorepo tool in the title."
+      }
+    ],
+    "relatedTechs": ["nextjs", "react", "typescript", "tailwindcss", "prisma", "postgresql"]
+  },
+  "preset": {
+    "template": "code-snippet",
+    "theme": "midnight",
+    "sampleTitle": "Deploying to Vercel",
+    "sampleSubtitle": "Zero-config deployments for modern web apps",
+    "sampleCode": "export default function handler(req, res) {\n  res.status(200).json({\n    message: 'Hello from Vercel!',\n    region: process.env.VERCEL_REGION\n  })\n}"
+  },
+  "meta": {
+    "priority": 1,
+    "searchVolume": 1600,
+    "status": "published",
+    "createdAt": "2025-12-14",
+    "updatedAt": "2025-12-14"
+  }
+}

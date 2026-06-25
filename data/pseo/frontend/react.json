@@ -1,0 +1,108 @@
+{
+  "id": "react",
+  "slug": "react",
+  "seo": {
+    "title": "React OG Image Generator - Create Social Cards for React Projects",
+    "description": "Generate professional Open Graph images for React projects. Create stunning social cards with React logo, JSX code snippets, and custom themes in seconds.",
+    "keywords": [
+      "react og image generator",
+      "react social card",
+      "react open graph image",
+      "react twitter card",
+      "react meta image generator"
+    ]
+  },
+  "tech": {
+    "name": "React",
+    "fullName": "React.js",
+    "category": "frontend",
+    "icon": "react",
+    "color": "#61DAFB",
+    "website": "https://react.dev",
+    "github": "https://github.com/facebook/react"
+  },
+  "content": {
+    "headline": "Create Stunning OG Images for Your React Projects",
+    "subheadline": "Generate professional social media cards that showcase your React expertise in seconds",
+    "introduction": "React has revolutionized how developers build user interfaces, powering millions of applications from startups to Fortune 500 companies. When sharing your React tutorials, component libraries, or project announcements on social media, a well-designed OG image can dramatically increase engagement and click-through rates. Our React OG Image Generator provides pre-configured templates featuring the iconic React logo, color schemes that match React's brand identity, and specialized support for JSX/TSX code snippets. Whether you're publishing a blog post about React hooks, announcing a new React component library, or sharing tips about React performance optimization, create visually stunning social cards that capture attention in crowded social feeds.",
+    "useCases": [
+      {
+        "title": "Technical Blog Posts",
+        "description": "Create eye-catching cover images for your React tutorials, hook explanations, and best practices articles on Medium, Dev.to, Hashnode, or your personal blog.",
+        "icon": "FileText"
+      },
+      {
+        "title": "Open Source Libraries",
+        "description": "Generate professional social cards for your React component libraries, hooks collections, and utility packages to increase GitHub stars and npm downloads.",
+        "icon": "Package"
+      },
+      {
+        "title": "Course & Tutorial Content",
+        "description": "Design consistent, branded thumbnails for your React video courses, workshop materials, and educational content across YouTube and course platforms.",
+        "icon": "GraduationCap"
+      },
+      {
+        "title": "Social Media Announcements",
+        "description": "Share React tips, version updates, and community news with professional images that stand out on Twitter, LinkedIn, and Discord.",
+        "icon": "Share2"
+      }
+    ],
+    "features": [
+      {
+        "title": "Official React Branding",
+        "description": "Pre-loaded React logo with the correct cyan color (#61DAFB) that matches official brand guidelines, ensuring your images look authentic and professional."
+      },
+      {
+        "title": "JSX/TSX Syntax Highlighting",
+        "description": "Beautiful code highlighting optimized for React patterns including hooks, functional components, JSX expressions, and TypeScript generics."
+      },
+      {
+        "title": "Component Preview Templates",
+        "description": "Specialized templates designed to showcase React components with macOS-style code windows that developers instantly recognize."
+      },
+      {
+        "title": "Tech Stack Composition",
+        "description": "Easily add complementary technology icons like TypeScript, Next.js, Redux, Tailwind CSS, or Vite to represent your complete tech stack."
+      }
+    ],
+    "codeExample": {
+      "language": "tsx",
+      "filename": "useCounter.tsx",
+      "code": "import { useState, useCallback } from 'react'\n\nexport function useCounter(initial = 0) {\n  const [count, setCount] = useState(initial)\n  \n  const increment = useCallback(() => {\n    setCount(c => c + 1)\n  }, [])\n  \n  const decrement = useCallback(() => {\n    setCount(c => c - 1)\n  }, [])\n  \n  return { count, increment, decrement }\n}",
+      "description": "A reusable counter hook demonstrating React's useState and useCallback patterns"
+    },
+    "faqs": [
+      {
+        "question": "What image dimensions work best for React project sharing?",
+        "answer": "For maximum compatibility across platforms, we recommend 1200x630 pixels (standard OG image). Twitter displays best at 1200x675, and for GitHub README files, 1280x640 provides optimal display. Our generator supports all these presets with one-click switching."
+      },
+      {
+        "question": "Can I showcase my entire React tech stack in one image?",
+        "answer": "Absolutely! You can add secondary icons for technologies commonly paired with React, such as TypeScript, Next.js, Redux, React Query, Tailwind CSS, Vite, or any of the 2600+ icons in our library. This helps viewers immediately understand your project's technology choices."
+      },
+      {
+        "question": "How do I make my React code snippets look professional?",
+        "answer": "Our generator includes 6 popular code themes (One Dark, Dracula, GitHub Dark, etc.) with proper JSX/TSX syntax highlighting. For best results, keep code snippets between 8-15 lines, use meaningful variable names, and showcase patterns that developers will recognize and appreciate."
+      },
+      {
+        "question": "Does this work for React Native projects too?",
+        "answer": "While this page focuses on React web projects, the generator works great for React Native too. Simply use the React Native icon instead, and consider using mobile-focused templates. The code highlighting supports both React and React Native syntax perfectly."
+      }
+    ],
+    "relatedTechs": ["nextjs", "typescript", "javascript", "tailwindcss", "nodejs", "github"]
+  },
+  "preset": {
+    "template": "code-snippet",
+    "theme": "aurora",
+    "sampleTitle": "Building Modern UIs with React 19",
+    "sampleSubtitle": "Exploring the latest features and best practices",
+    "sampleCode": "function App() {\n  const [data, setData] = useState(null)\n  \n  useEffect(() => {\n    fetchUserData().then(setData)\n  }, [])\n  \n  if (!data) return <Loading />\n  \n  return <Dashboard user={data} />\n}"
+  },
+  "meta": {
+    "priority": 1,
+    "searchVolume": 2400,
+    "status": "published",
+    "createdAt": "2025-12-14",
+    "updatedAt": "2025-12-14"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "vscode",
+  "slug": "vscode",
+  "seo": {
+    "title": "VS Code OG Image Generator - Create Social Cards for VS Code Content",
+    "description": "Generate professional Open Graph images for VS Code tutorials. Create stunning social cards with VS Code logo, extensions, and developer themes.",
+    "keywords": [
+      "vscode og image generator",
+      "visual studio code social card",
+      "vscode open graph",
+      "vscode twitter card",
+      "vs code meta image"
+    ]
+  },
+  "tech": {
+    "name": "VS Code",
+    "fullName": "Visual Studio Code",
+    "category": "tool",
+    "icon": "visualstudiocode",
+    "color": "#007ACC",
+    "website": "https://code.visualstudio.com",
+    "github": "https://github.com/microsoft/vscode"
+  },
+  "content": {
+    "headline": "Design Professional OG Images for VS Code Content",
+    "subheadline": "Create engaging social cards for the world's most popular code editor",
+    "introduction": "Visual Studio Code has become the dominant code editor for developers worldwide, with its extensibility, built-in Git integration, IntelliSense, and vast extension marketplace. Supporting virtually every programming language and framework, VS Code powers the development workflow for millions of developers from students to professionals. When sharing VS Code tips, extension recommendations, keyboard shortcuts, customization guides, or productivity hacks, professional OG images help your content reach fellow developers and boost engagement.\n\nOur VS Code OG Image Generator features the distinctive blue VS Code logo, themes optimized for configuration files and code snippets, and templates perfect for showcasing editor features. Whether you're writing about must-have extensions, settings.json configurations, debugging techniques, or workspace customization, create images that resonate with the VS Code community and stand out across social platforms.",
+    "useCases": [
+      {
+        "title": "Extension Showcases",
+        "description": "Create compelling cover images for extension recommendations, marketplace highlights, and productivity tool collections that boost developer workflows.",
+        "icon": "Puzzle"
+      },
+      {
+        "title": "Configuration Guides",
+        "description": "Generate professional cards for settings.json tutorials, keybindings customization, theme setups, and editor configuration optimization.",
+        "icon": "Settings"
+      },
+      {
+        "title": "Productivity Tips",
+        "description": "Design engaging thumbnails for keyboard shortcuts, multi-cursor editing, snippets, refactoring tools, and efficiency improvement tutorials.",
+        "icon": "Zap"
+      },
+      {
+        "title": "Debugging Tutorials",
+        "description": "Share debugging configuration guides, launch.json setups, breakpoint techniques, and troubleshooting workflows with eye-catching images.",
+        "icon": "Bug"
+      }
+    ],
+    "features": [
+      {
+        "title": "Official VS Code Branding",
+        "description": "Pre-loaded VS Code logo with the signature blue (#007ACC) that matches official brand guidelines, instantly recognizable to developers everywhere."
+      },
+      {
+        "title": "Config File Highlighting",
+        "description": "Beautiful syntax highlighting for settings.json, keybindings.json, tasks.json, and launch.json with proper JSON structure rendering."
+      },
+      {
+        "title": "Editor-Focused Themes",
+        "description": "Curated themes matching VS Code's aesthetic, perfect for configuration examples, code snippets, and technical tutorial content."
+      },
+      {
+        "title": "Language Integration",
+        "description": "Easily add JavaScript, TypeScript, Python, Go, or other language icons to show VS Code usage for specific development contexts."
+      }
+    ],
+    "codeExample": {
+      "language": "json",
+      "filename": "settings.json",
+      "code": "{\n  \"editor.fontSize\": 14,\n  \"editor.tabSize\": 2,\n  \"editor.formatOnSave\": true,\n  \"editor.defaultFormatter\": \"esbenp.prettier-vscode\",\n  \"editor.codeActionsOnSave\": {\n    \"source.fixAll.eslint\": true\n  },\n  \"workbench.colorTheme\": \"One Dark Pro\",\n  \"terminal.integrated.fontSize\": 13,\n  \"files.autoSave\": \"onFocusChange\",\n  \"git.autofetch\": true,\n  \"typescript.updateImportsOnFileMove.enabled\": \"always\"\n}",
+      "description": "A well-configured VS Code settings.json for optimal TypeScript development workflow"
+    },
+    "faqs": [
+      {
+        "question": "How do I showcase VS Code extensions effectively?",
+        "answer": "For extension recommendations, use the 'Minimalist' or 'Banner' template listing extension names or categories. Add VS Code branding prominently. Alternatively, use 'Split' template - extension benefits on one side, sample configuration or usage on the other."
+      },
+      {
+        "question": "What template works best for keyboard shortcut guides?",
+        "answer": "For shortcut guides, use the 'Banner' template with clear text listing key combinations, or 'Minimalist' focusing on one powerful shortcut technique. VS Code icon makes it immediately clear the content is editor-specific. Keep shortcuts categorized (editing, navigation, debugging)."
+      },
+      {
+        "question": "Can I create images for settings.json tutorials?",
+        "answer": "Absolutely! Use the 'Code Snippet' template with JSON syntax highlighting for settings.json or keybindings.json files. Show 8-12 key settings that demonstrate a specific optimization or workflow improvement. The highlighter beautifully renders JSON structure."
+      },
+      {
+        "question": "How should I represent language-specific VS Code content?",
+        "answer": "For language-specific tutorials (e.g., 'Python in VS Code'), add both VS Code and Python icons. Show relevant extensions or configuration in your code snippet. Use 'Code Snippet' for launch.json or tasks.json specific to that language's workflow."
+      }
+    ],
+    "relatedTechs": ["typescript", "javascript", "python", "go", "github", "nodejs"]
+  },
+  "preset": {
+    "template": "code-snippet",
+    "theme": "ocean",
+    "sampleTitle": "Optimizing VS Code for TypeScript",
+    "sampleSubtitle": "Essential settings and extensions for TS developers",
+    "sampleCode": "{\n  \"typescript.preferences.importModuleSpecifier\": \"relative\",\n  \"typescript.updateImportsOnFileMove.enabled\": \"always\",\n  \"editor.codeActionsOnSave\": {\n    \"source.organizeImports\": true\n  }\n}"
+  },
+  "meta": {
+    "priority": 1,
+    "searchVolume": 2300,
+    "status": "published",
+    "createdAt": "2025-12-14",
+    "updatedAt": "2025-12-14"
+  }
+}

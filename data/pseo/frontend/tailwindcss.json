@@ -1,0 +1,104 @@
+{
+  "id": "tailwindcss",
+  "slug": "tailwindcss",
+  "seo": {
+    "title": "Tailwind CSS OG Image Generator - Create Social Cards for Tailwind Projects",
+    "description": "Generate beautiful Open Graph images for Tailwind CSS projects. Create professional social cards with Tailwind logo, utility classes, and vibrant themes.",
+    "keywords": [
+      "tailwind css og image",
+      "tailwindcss social card",
+      "tailwind open graph",
+      "tailwind twitter card",
+      "tailwind meta image"
+    ]
+  },
+  "tech": {
+    "name": "Tailwind CSS",
+    "fullName": "Tailwind CSS",
+    "category": "frontend",
+    "icon": "tailwindcss",
+    "color": "#06B6D4",
+    "website": "https://tailwindcss.com",
+    "github": "https://github.com/tailwindlabs/tailwindcss"
+  },
+  "content": {
+    "headline": "Design Stunning OG Images for Tailwind CSS Projects",
+    "subheadline": "Create vibrant social cards that reflect Tailwind's utility-first philosophy",
+    "introduction": "Tailwind CSS has revolutionized how developers approach styling, replacing traditional CSS methodologies with a utility-first approach that promotes rapid development and consistent design systems. The framework's distinctive cyan branding and growing ecosystem of plugins and tools have made it the go-to choice for modern web applications. When sharing Tailwind tutorials, component libraries, design systems, or UI showcases on social media, eye-catching OG images can dramatically increase engagement.\n\nOur Tailwind CSS OG Image Generator features the vibrant cyan Tailwind logo, color schemes that match the framework's energetic brand identity, and templates designed to showcase utility classes and component code beautifully. From responsive design tutorials to custom plugin announcements, create images that capture Tailwind's modern, developer-friendly aesthetic and stand out in crowded social feeds.",
+    "useCases": [
+      {
+        "title": "Component Libraries",
+        "description": "Generate professional social cards for Tailwind component collections, UI kits, and design systems you're sharing with the community.",
+        "icon": "Layers"
+      },
+      {
+        "title": "Design System Docs",
+        "description": "Create branded cover images for design system documentation, color palette guides, and spacing scale references built with Tailwind.",
+        "icon": "Palette"
+      },
+      {
+        "title": "Tutorial Content",
+        "description": "Design engaging thumbnails for Tailwind tutorials covering responsive design, dark mode, custom configurations, and advanced patterns.",
+        "icon": "GraduationCap"
+      },
+      {
+        "title": "Plugin Announcements",
+        "description": "Share custom Tailwind plugins, utility extensions, and configuration presets with images that showcase their value and usage.",
+        "icon": "Package"
+      }
+    ],
+    "features": [
+      {
+        "title": "Tailwind Cyan Branding",
+        "description": "Pre-configured with Tailwind's signature cyan (#06B6D4) and complementary colors that match the official brand guidelines and documentation aesthetics."
+      },
+      {
+        "title": "Utility Class Highlighting",
+        "description": "Superior syntax highlighting that beautifully renders Tailwind's utility classes, responsive variants, and state modifiers in code examples."
+      },
+      {
+        "title": "Vibrant Color Themes",
+        "description": "Curated themes with bright, energetic gradients that capture Tailwind's modern identity and make your content visually appealing."
+      },
+      {
+        "title": "Framework Integration",
+        "description": "Easily combine with React, Next.js, Vue, or Alpine.js icons to show the complete stack behind your Tailwind-powered projects."
+      }
+    ],
+    "codeExample": {
+      "language": "tsx",
+      "filename": "Button.tsx",
+      "code": "export function Button({ variant = 'primary', children }) {\n  return (\n    <button\n      className={cn(\n        'px-4 py-2 rounded-lg font-medium',\n        'transition-colors duration-200',\n        'focus:outline-none focus:ring-2',\n        variant === 'primary' &&\n          'bg-cyan-500 hover:bg-cyan-600 text-white',\n        variant === 'secondary' &&\n          'bg-gray-200 hover:bg-gray-300 text-gray-900'\n      )}\n    >\n      {children}\n    </button>\n  )\n}",
+      "description": "A reusable button component showcasing Tailwind's utility classes and responsive patterns"
+    },
+    "faqs": [
+      {
+        "question": "How do I showcase Tailwind utility classes effectively?",
+        "answer": "Use the 'Code Snippet' template with a clean, modern theme. Keep your code example focused (10-15 lines) showing practical utility usage. The syntax highlighter properly colors Tailwind classes, making them easy to read. Consider showing before/after examples or component variations to demonstrate Tailwind's flexibility."
+      },
+      {
+        "question": "What's the best approach for Tailwind design system content?",
+        "answer": "For design systems, use the 'Minimalist' template to highlight your color palette or the 'Split' template to show system overview on one side and code on the other. Add your primary brand color alongside Tailwind's cyan to represent your custom design system built on Tailwind."
+      },
+      {
+        "question": "Can I display custom Tailwind configurations?",
+        "answer": "Yes! Use the JavaScript or TypeScript syntax highlighting for tailwind.config.js files. This works great for showing custom color scales, spacing configurations, or plugin setups. The 'Code Snippet' template provides ample space for configuration examples."
+      }
+    ],
+    "relatedTechs": ["react", "nextjs", "vue", "typescript", "javascript", "nodejs"]
+  },
+  "preset": {
+    "template": "code-snippet",
+    "theme": "ocean",
+    "sampleTitle": "Beautiful UI with Tailwind CSS",
+    "sampleSubtitle": "Utility-first styling for modern web apps",
+    "sampleCode": "<div className=\"flex items-center gap-4\">\n  <Avatar src={user.image} />\n  <div>\n    <h3 className=\"font-semibold\">\n      {user.name}\n    </h3>\n  </div>\n</div>"
+  },
+  "meta": {
+    "priority": 1,
+    "searchVolume": 2800,
+    "status": "published",
+    "createdAt": "2025-12-14",
+    "updatedAt": "2025-12-14"
+  }
+}

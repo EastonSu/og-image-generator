@@ -1,0 +1,383 @@
+@import "tailwindcss";
+
+/* 
+ * Tailwind CSS v4 动态类问题说明：
+ * 
+ * Tailwind 在编译时扫描代码中的类名，无法识别动态拼接的类名：
+ *   ❌ className={`${condition ? 'pl-12' : 'px-4'}`}
+ *   ✅ className={condition ? 'pl-12 pr-4' : 'px-4'}
+ * 
+ * 解决方案：
+ * 1. 使用 inline style（推荐，已采用）
+ * 2. 在 @layer utilities 中预声明
+ * 3. 确保类名在代码中完整出现
+ */
+
+:root {
+  /* Easton Tools visual system: dark product surface, coral CTA, warm ink. */
+  --color-primary: #cc785c;
+  --color-primary-hover: #a9583e;
+  --color-primary-light: rgba(204, 120, 92, 0.16);
+
+  --color-ink: #faf9f5;
+  --color-body: #d6cec3;
+  --color-muted: #a09d96;
+  --color-muted-soft: #6f6a62;
+  --color-canvas: #faf9f5;
+  --color-surface-soft: #f5f0e8;
+  --color-surface-card: #efe9de;
+  --color-surface-strong: #e8e0d2;
+  --color-surface-dark: #181715;
+  --color-surface-dark-elevated: #252320;
+  --color-surface-dark-soft: #1f1e1b;
+  --color-accent-teal: #5db8a6;
+  --color-accent-amber: #e8a55a;
+
+  /* App aliases retained for the existing component system. */
+  --color-bg-primary: var(--color-surface-dark);
+  --color-bg-secondary: var(--color-surface-dark-soft);
+  --color-bg-tertiary: var(--color-surface-dark-elevated);
+  --color-bg-elevated: #2b2925;
+  --color-bg-hover: #332f2a;
+  --color-bg-tertiary-rgb: 37, 35, 32;
+  --color-text-muted-rgb: 160, 157, 150;
+
+  --color-border: rgba(250, 249, 245, 0.12);
+  --color-border-hover: rgba(250, 249, 245, 0.22);
+  --color-border-focus: var(--color-primary);
+
+  --color-text-primary: var(--color-ink);
+  --color-text-secondary: var(--color-body);
+  --color-text-muted: var(--color-muted);
+  --color-text-disabled: var(--color-muted-soft);
+  --color-text-tertiary: var(--color-muted);
+
+  --color-success: #5db872;
+  --color-success-bg: rgba(93, 184, 114, 0.16);
+  --color-warning: #d4a017;
+  --color-error: #c64545;
+
+  /* 圆角 */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+
+  /* 动画 */
+  --transition-fast: 150ms;
+  --transition-normal: 200ms;
+  --transition-slow: 300ms;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background:
+    linear-gradient(rgba(250, 249, 245, 0.018) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(250, 249, 245, 0.018) 1px, transparent 1px),
+    radial-gradient(circle at 8% 8%, rgba(204, 120, 92, 0.11), transparent 30%),
+    radial-gradient(circle at 88% 12%, rgba(93, 184, 166, 0.08), transparent 34%),
+    var(--color-bg-primary);
+  background-size: 32px 32px, 32px 32px, auto, auto, auto;
+  color: var(--color-text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 滚动条样式 */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-border-hover);
+}
+
+/* 工具类 */
+.gradient-text {
+  background: linear-gradient(135deg, #faf9f5 0%, #cc785c 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* 面板动画 */
+@keyframes slide-in-left {
+  from {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slide-out-left {
+  from {
+    transform: translateX(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+}
+
+.panel-enter {
+  animation: slide-in-left var(--transition-normal) ease-out;
+}
+
+.panel-exit {
+  animation: slide-out-left var(--transition-fast) ease-in;
+}
+
+/* 自定义滑块样式 */
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+  margin: 0;
+}
+
+input[type="range"]::-webkit-slider-runnable-track {
+  background: transparent;
+  height: 20px;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  background: var(--color-canvas);
+  border: 1px solid var(--color-border);
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+  margin-top: 2px;
+}
+
+input[type="range"]::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+input[type="range"]::-moz-range-track {
+  background: transparent;
+  height: 20px;
+}
+
+input[type="range"]::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  background: var(--color-canvas);
+  border-radius: 50%;
+  cursor: pointer;
+  border: none;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* 按钮微交互 */
+.btn-icon {
+  transition: all var(--transition-fast) ease;
+}
+
+.btn-icon:hover {
+  transform: scale(1.05);
+}
+
+.btn-icon:active {
+  transform: scale(0.95);
+}
+
+/* Panel scrollbar - 更细的滚动条 */
+.panel-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-bg-hover) transparent;
+}
+
+.panel-scroll::-webkit-scrollbar {
+  width: 5px;
+}
+
+.panel-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.panel-scroll::-webkit-scrollbar-thumb {
+  background: var(--color-bg-hover);
+  border-radius: 3px;
+}
+
+.panel-scroll::-webkit-scrollbar-thumb:hover {
+  background: var(--color-border);
+}
+
+/* Input focus ring animation */
+.input-focus {
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.input-focus:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px var(--color-primary-light);
+}
+
+/* Button press effect */
+.btn-press:active {
+  transform: scale(0.97);
+}
+
+/* Template card styles */
+.template-card {
+  transition: transform var(--transition-normal) ease, 
+              box-shadow var(--transition-normal) ease,
+              border-color var(--transition-normal) ease;
+}
+
+.template-card:hover {
+  transform: translateY(-2px);
+}
+
+.template-card:active {
+  transform: translateY(0) scale(0.98);
+}
+
+/* Card thumbnail hover effect */
+.card-thumbnail {
+  transition: transform var(--transition-normal) ease;
+}
+
+.card-thumbnail:hover {
+  transform: scale(1.02);
+}
+
+/* Selection indicator animation */
+@keyframes check-pop {
+  0% {
+    transform: scale(0);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1.2);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.selection-check {
+  animation: check-pop var(--transition-normal) ease-out;
+}
+
+/* Smooth ring animation for selected items */
+@keyframes ring-pulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(204, 120, 92, 0.34);
+  }
+  50% {
+    box-shadow: 0 0 0 4px rgba(204, 120, 92, 0.1);
+  }
+}
+
+/* Icon nav hover glow */
+.nav-icon-glow:hover {
+  box-shadow: 0 0 12px rgba(204, 120, 92, 0.15);
+}
+
+/* Subtle gradient overlay for cards */
+.card-gradient-overlay {
+  background: linear-gradient(
+    180deg,
+    transparent 0%,
+    rgba(0, 0, 0, 0.02) 50%,
+    rgba(0, 0, 0, 0.05) 100%
+  );
+}
+
+/* Better focus states for accessibility */
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* Smooth color input styling */
+input[type="color"] {
+  -webkit-appearance: none;
+  appearance: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+input[type="color"]::-webkit-color-swatch-wrapper {
+  padding: 0;
+}
+
+input[type="color"]::-webkit-color-swatch {
+  border: none;
+  border-radius: inherit;
+}
+
+/* Editor workbench: product canvas stage aligned with Easton Tools. */
+.editor-workbench {
+  background: var(--color-bg-primary);
+  color: var(--color-text-primary);
+}
+
+.editor-canvas-stage {
+  position: relative;
+  isolation: isolate;
+  background:
+    linear-gradient(rgba(250, 249, 245, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(250, 249, 245, 0.025) 1px, transparent 1px),
+    linear-gradient(135deg, rgba(204, 120, 92, 0.12), transparent 36%),
+    linear-gradient(315deg, rgba(93, 184, 166, 0.08), transparent 34%),
+    #181715;
+  background-size: 32px 32px, 32px 32px, 100% 100%, 100% 100%, 100% 100%;
+}
+
+.editor-canvas-stage::before {
+  content: "";
+  position: absolute;
+  inset: 28px;
+  z-index: 0;
+  pointer-events: none;
+  border: 1px solid rgba(250, 249, 245, 0.06);
+  background:
+    linear-gradient(180deg, rgba(250, 249, 245, 0.04), rgba(250, 249, 245, 0)),
+    linear-gradient(90deg, rgba(204, 120, 92, 0.08), transparent 32%, transparent 68%, rgba(93, 184, 166, 0.06));
+}
+
+.editor-canvas-stage > * {
+  position: relative;
+  z-index: 1;
+}
+
+.editor-workbench input,
+.editor-workbench textarea,
+.editor-workbench select {
+  color-scheme: dark;
+}

@@ -1,0 +1,104 @@
+{
+  "id": "vue",
+  "slug": "vue",
+  "seo": {
+    "title": "Vue.js OG Image Generator - Create Social Cards for Vue Projects",
+    "description": "Generate beautiful Open Graph images for Vue.js projects. Create professional social cards with Vue logo, SFC code snippets, and elegant themes.",
+    "keywords": [
+      "vue og image generator",
+      "vue social card",
+      "vuejs open graph",
+      "vue twitter card",
+      "vue meta image"
+    ]
+  },
+  "tech": {
+    "name": "Vue.js",
+    "fullName": "Vue.js",
+    "category": "frontend",
+    "icon": "vuedotjs",
+    "color": "#4FC08D",
+    "website": "https://vuejs.org",
+    "github": "https://github.com/vuejs/core"
+  },
+  "content": {
+    "headline": "Design Beautiful OG Images for Vue.js Projects",
+    "subheadline": "Create professional social cards that reflect Vue's elegance and simplicity",
+    "introduction": "Vue.js has earned its reputation as the progressive JavaScript framework through its gentle learning curve and powerful capabilities. The framework's distinctive green branding and approachable philosophy have made it a favorite among developers worldwide. When promoting your Vue tutorials, Nuxt applications, or Vue component libraries on social media, the right visual representation matters. Our Vue.js OG Image Generator offers templates specifically designed for the Vue ecosystem, featuring the official Vue logo, matching emerald color schemes, and support for Single File Component (SFC) syntax highlighting. From Composition API tutorials to Vue 3 migration guides, create images that resonate with the Vue community and drive engagement to your content.",
+    "useCases": [
+      {
+        "title": "Vue Tutorial Articles",
+        "description": "Design compelling cover images for tutorials covering Composition API, Vue Router, Pinia state management, and Vue 3 features on your blog or publishing platform.",
+        "icon": "BookOpen"
+      },
+      {
+        "title": "Nuxt.js Projects",
+        "description": "Create professional cards for Nuxt applications, showcasing server-side rendering, static site generation, and full-stack Vue development.",
+        "icon": "Server"
+      },
+      {
+        "title": "Component Libraries",
+        "description": "Generate attractive social images for your Vue UI component libraries, helping them stand out in the crowded ecosystem of Vue packages.",
+        "icon": "Layers"
+      },
+      {
+        "title": "Community Contributions",
+        "description": "Share Vue tips, RFC discussions, and ecosystem news with images that match Vue's friendly, welcoming brand identity.",
+        "icon": "Users"
+      }
+    ],
+    "features": [
+      {
+        "title": "Vue Brand Colors",
+        "description": "Pre-configured with Vue's signature emerald green (#4FC08D) and complementary dark tones that match the official Vue.js brand guidelines."
+      },
+      {
+        "title": "SFC Syntax Support",
+        "description": "Proper highlighting for Vue Single File Components including <script setup>, <template>, and <style> blocks with scoped CSS support."
+      },
+      {
+        "title": "Composition API Ready",
+        "description": "Templates optimized for showcasing modern Vue 3 patterns like ref, reactive, computed, and composable functions."
+      },
+      {
+        "title": "Ecosystem Integration",
+        "description": "Easily add Nuxt, Pinia, Vue Router, VueUse, or Vite icons to showcase your complete Vue technology stack."
+      }
+    ],
+    "codeExample": {
+      "language": "vue",
+      "filename": "Counter.vue",
+      "code": "<script setup lang=\"ts\">\nimport { ref, computed } from 'vue'\n\nconst count = ref(0)\nconst doubled = computed(() => count.value * 2)\n\nfunction increment() {\n  count.value++\n}\n</script>\n\n<template>\n  <button @click=\"increment\">\n    Count: {{ count }} ({{ doubled }})\n  </button>\n</template>",
+      "description": "A Vue 3 counter component using Composition API with script setup syntax"
+    },
+    "faqs": [
+      {
+        "question": "Can I create images for both Vue 2 and Vue 3 content?",
+        "answer": "Yes! While our default templates and code highlighting are optimized for Vue 3's Composition API, the generator works perfectly for Vue 2 Options API content as well. Simply paste your Vue 2 code and it will be highlighted correctly."
+      },
+      {
+        "question": "How do I showcase Nuxt.js projects?",
+        "answer": "For Nuxt projects, we recommend adding the Nuxt icon as a secondary icon alongside Vue. You can also use our server-focused templates that better represent full-stack applications. The code highlighting supports Nuxt-specific patterns like useAsyncData and useFetch."
+      },
+      {
+        "question": "What's the best template for Vue component libraries?",
+        "answer": "The 'Code Snippet' template works great for component libraries as it prominently displays your component code. For libraries with multiple components, consider the 'Split' template which can show the component name on one side and a code preview on the other."
+      }
+    ],
+    "relatedTechs": ["javascript", "typescript", "tailwindcss", "nodejs", "github", "vscode"]
+  },
+  "preset": {
+    "template": "code-snippet",
+    "theme": "forest",
+    "sampleTitle": "Mastering Vue 3 Composition API",
+    "sampleSubtitle": "Build reactive applications with modern patterns",
+    "sampleCode": "<script setup>\nconst props = defineProps(['title'])\nconst emit = defineEmits(['update'])\n\nconst handleClick = () => {\n  emit('update', props.title)\n}\n</script>"
+  },
+  "meta": {
+    "priority": 1,
+    "searchVolume": 1800,
+    "status": "published",
+    "createdAt": "2025-12-14",
+    "updatedAt": "2025-12-14"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "postgresql",
+  "slug": "postgresql",
+  "seo": {
+    "title": "PostgreSQL OG Image Generator - Create Social Cards for Postgres Projects",
+    "description": "Generate professional Open Graph images for PostgreSQL projects. Create stunning social cards with Postgres logo, SQL queries, and database themes.",
+    "keywords": [
+      "postgresql og image generator",
+      "postgres social card",
+      "postgresql open graph",
+      "postgres twitter card",
+      "postgresql meta image"
+    ]
+  },
+  "tech": {
+    "name": "PostgreSQL",
+    "fullName": "PostgreSQL",
+    "category": "database",
+    "icon": "postgresql",
+    "color": "#4169E1",
+    "website": "https://www.postgresql.org",
+    "github": "https://github.com/postgres/postgres"
+  },
+  "content": {
+    "headline": "Create Professional OG Images for PostgreSQL Projects",
+    "subheadline": "Generate social cards that showcase the world's most advanced open source database",
+    "introduction": "PostgreSQL has earned its reputation as the world's most advanced open source relational database, powering applications from startups to enterprises with its robustness, extensibility, and standards compliance. Supporting advanced features like JSONB, full-text search, spatial data, and custom types, PostgreSQL continues to be the database of choice for demanding applications. When sharing PostgreSQL tutorials, query optimization guides, schema designs, or performance benchmarks, professional OG images help attract database engineers and boost content engagement.\n\nOur PostgreSQL OG Image Generator features the distinctive blue elephant logo, themes optimized for SQL queries and schema diagrams, and templates perfect for showcasing database concepts. Whether you're writing about advanced queries, indexing strategies, PostGIS for geospatial data, or Postgres extensions, create images that resonate with the PostgreSQL community and stand out in technical feeds.",
+    "useCases": [
+      {
+        "title": "Query Optimization",
+        "description": "Create compelling cover images for SQL optimization tutorials, EXPLAIN plans, index strategies, and performance tuning guides.",
+        "icon": "Gauge"
+      },
+      {
+        "title": "Schema Design",
+        "description": "Generate professional cards for database design patterns, normalization guides, constraint usage, and schema migration tutorials.",
+        "icon": "Database"
+      },
+      {
+        "title": "Advanced Features",
+        "description": "Design engaging thumbnails for content about JSONB, full-text search, window functions, CTEs, and PostgreSQL-specific capabilities.",
+        "icon": "Sparkles"
+      },
+      {
+        "title": "Integration Guides",
+        "description": "Share PostgreSQL integration tutorials with Node.js, Python, Go, Prisma, or TypeORM with eye-catching social images.",
+        "icon": "Code"
+      }
+    ],
+    "features": [
+      {
+        "title": "Official PostgreSQL Branding",
+        "description": "Pre-loaded elephant logo with the signature royal blue (#4169E1) that matches official brand guidelines, instantly recognizable to database professionals."
+      },
+      {
+        "title": "SQL Syntax Highlighting",
+        "description": "Beautiful highlighting for PostgreSQL queries including SELECT, JOIN, window functions, CTEs, and Postgres-specific syntax extensions."
+      },
+      {
+        "title": "Database-Focused Themes",
+        "description": "Curated themes that work perfectly for SQL queries, schema definitions, and technical database content with excellent readability."
+      },
+      {
+        "title": "Full Stack Integration",
+        "description": "Easily add Node.js, Python, Go, Prisma, or Docker icons to show your complete database infrastructure stack."
+      }
+    ],
+    "codeExample": {
+      "language": "sql",
+      "filename": "query.sql",
+      "code": "-- Get top users by engagement with window functions\nWITH user_stats AS (\n  SELECT\n    user_id,\n    COUNT(*) as post_count,\n    SUM(likes) as total_likes,\n    RANK() OVER (\n      ORDER BY SUM(likes) DESC\n    ) as rank\n  FROM posts\n  WHERE created_at > NOW() - INTERVAL '30 days'\n  GROUP BY user_id\n)\nSELECT * FROM user_stats\nWHERE rank <= 10;",
+      "description": "A PostgreSQL query demonstrating CTEs and window functions for analytics"
+    },
+    "faqs": [
+      {
+        "question": "How do I showcase complex SQL queries effectively?",
+        "answer": "Use the 'Code Snippet' template with SQL syntax highlighting. Keep queries focused (10-15 lines) showing the most interesting part. For complex queries with CTEs or window functions, format them with clear indentation. The highlighter beautifully renders PostgreSQL's keywords and structure."
+      },
+      {
+        "question": "What template works best for schema design content?",
+        "answer": "For schema designs, use 'Code Snippet' to show CREATE TABLE statements or 'Minimalist' for high-level schema overview. Consider showing the most interesting tables with constraints, indexes, or foreign keys that demonstrate design patterns."
+      },
+      {
+        "question": "Can I create images for Prisma or TypeORM content?",
+        "answer": "Absolutely! For ORM content, add the PostgreSQL icon alongside your language icon (TypeScript/JavaScript). Show the ORM code (Prisma schema or TypeORM entities) using TypeScript highlighting. This helps viewers understand you're covering database integration, not pure SQL."
+      },
+      {
+        "question": "How should I represent PostGIS or extensions?",
+        "answer": "For PostGIS content, use PostgreSQL branding and show spatial queries in your code snippet. In your title, mention 'PostgreSQL + PostGIS' to indicate the extension. The same approach works for other extensions like pg_trgm or timescaledb."
+      }
+    ],
+    "relatedTechs": ["nodejs", "python", "typescript", "docker", "go", "react"]
+  },
+  "preset": {
+    "template": "code-snippet",
+    "theme": "ocean",
+    "sampleTitle": "Advanced PostgreSQL Queries",
+    "sampleSubtitle": "Window functions and CTEs for powerful analytics",
+    "sampleCode": "SELECT\n  product_id,\n  AVG(price) OVER (\n    PARTITION BY category\n    ORDER BY created_at\n  ) as avg_price\nFROM products;"
+  },
+  "meta": {
+    "priority": 1,
+    "searchVolume": 2100,
+    "status": "published",
+    "createdAt": "2025-12-14",
+    "updatedAt": "2025-12-14"
+  }
+}

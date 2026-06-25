@@ -1,0 +1,108 @@
+{
+  "id": "redis",
+  "slug": "redis",
+  "seo": {
+    "title": "Redis OG Image Generator - Create Social Cards for Redis Projects",
+    "description": "Generate professional Open Graph images for Redis projects. Create stunning social cards with Redis logo, caching patterns, and fast themes.",
+    "keywords": [
+      "redis og image generator",
+      "redis social card",
+      "redis open graph",
+      "redis twitter card",
+      "redis meta image"
+    ]
+  },
+  "tech": {
+    "name": "Redis",
+    "fullName": "Redis",
+    "category": "database",
+    "icon": "redis",
+    "color": "#DC382D",
+    "website": "https://redis.io",
+    "github": "https://github.com/redis/redis"
+  },
+  "content": {
+    "headline": "Create Fast OG Images for Redis Projects",
+    "subheadline": "Generate social cards for the blazing-fast in-memory data store",
+    "introduction": "Redis has become the de facto standard for in-memory caching, session storage, and real-time data structures, powering high-performance applications across the globe. Supporting data structures like strings, hashes, lists, sets, and sorted sets, along with pub/sub messaging and Lua scripting, Redis enables developers to build lightning-fast features. When sharing Redis tutorials, caching strategies, pub/sub implementations, or performance optimizations, professional OG images help attract backend developers and boost content visibility.\n\nOur Redis OG Image Generator features the iconic red Redis logo, themes optimized for command examples and architecture diagrams, and templates perfect for showcasing caching patterns and data structures. Whether you're writing about cache invalidation strategies, using Redis with Node.js or Python, implementing rate limiting, or building real-time features with pub/sub, create images that capture Redis's speed and resonate with the community.",
+    "useCases": [
+      {
+        "title": "Caching Strategies",
+        "description": "Create compelling cover images for caching patterns, cache-aside, write-through, TTL strategies, and performance optimization tutorials.",
+        "icon": "Zap"
+      },
+      {
+        "title": "Session Management",
+        "description": "Generate professional cards for session storage guides, authentication patterns, and distributed session management tutorials.",
+        "icon": "Key"
+      },
+      {
+        "title": "Real-time Features",
+        "description": "Design engaging thumbnails for pub/sub messaging, real-time notifications, WebSocket backends, and event streaming with Redis.",
+        "icon": "Radio"
+      },
+      {
+        "title": "Data Structures",
+        "description": "Share tutorials about Redis data types, sorted sets for leaderboards, HyperLogLog for analytics, and advanced data structure usage.",
+        "icon": "Database"
+      }
+    ],
+    "features": [
+      {
+        "title": "Official Redis Branding",
+        "description": "Pre-loaded Redis logo with the signature red (#DC382D) that matches official brand guidelines, instantly recognizable to backend engineers."
+      },
+      {
+        "title": "Command Highlighting",
+        "description": "Clean highlighting for Redis commands (SET, GET, HSET, ZADD, PUBLISH) and code examples showing client library usage."
+      },
+      {
+        "title": "Performance-Focused Themes",
+        "description": "Curated themes with bold, energetic colors that match Redis's fast, high-performance identity and make technical content stand out."
+      },
+      {
+        "title": "Backend Stack Integration",
+        "description": "Easily add Node.js, Python, Go, Docker, or Kubernetes icons to show your complete caching and data infrastructure."
+      }
+    ],
+    "codeExample": {
+      "language": "javascript",
+      "filename": "cache.js",
+      "code": "import { createClient } from 'redis'\n\nconst redis = createClient()\nawait redis.connect()\n\n// Cache-aside pattern\nasync function getUser(id) {\n  const cached = await redis.get(`user:${id}`)\n  \n  if (cached) {\n    return JSON.parse(cached)\n  }\n  \n  const user = await db.users.findById(id)\n  await redis.setEx(`user:${id}`, 3600, JSON.stringify(user))\n  \n  return user\n}",
+      "description": "Implementing cache-aside pattern with Redis and Node.js for efficient data access"
+    },
+    "faqs": [
+      {
+        "question": "How do I showcase Redis commands and patterns?",
+        "answer": "Use the 'Code Snippet' template showing client library usage (Node.js, Python, Go). While you could show raw Redis commands, most developers prefer seeing actual code integration. Keep examples focused on one pattern (caching, pub/sub, etc.) for clarity."
+      },
+      {
+        "question": "What template works best for caching architecture content?",
+        "answer": "For architecture discussions, use the 'Banner' or 'Minimalist' template with a descriptive title about your caching strategy. You can also use 'Split' - describe the pattern on one side, show implementation code on the other. Add relevant stack icons (Redis + your language + database)."
+      },
+      {
+        "question": "Can I create images for Redis pub/sub tutorials?",
+        "answer": "Absolutely! Use code examples showing publish() and subscribe() methods from your Redis client. The 'Code Snippet' template works great for demonstrating message publishing or subscription handling. Mention 'Redis Pub/Sub' clearly in your title."
+      },
+      {
+        "question": "How should I represent Redis with Docker or Kubernetes?",
+        "answer": "For deployment content, add Docker or Kubernetes icons alongside Redis. Show docker-compose configuration or Kubernetes manifests using YAML highlighting. This helps viewers understand you're covering infrastructure and deployment, not just Redis usage."
+      }
+    ],
+    "relatedTechs": ["nodejs", "python", "docker", "kubernetes", "postgresql", "go"]
+  },
+  "preset": {
+    "template": "code-snippet",
+    "theme": "sunset",
+    "sampleTitle": "High-Performance Caching with Redis",
+    "sampleSubtitle": "Sub-millisecond data access for modern apps",
+    "sampleCode": "await redis.set('user:123', JSON.stringify(user), {\n  EX: 3600 // Expire in 1 hour\n})\n\nconst cached = await redis.get('user:123')"
+  },
+  "meta": {
+    "priority": 1,
+    "searchVolume": 1700,
+    "status": "published",
+    "createdAt": "2025-12-14",
+    "updatedAt": "2025-12-14"
+  }
+}

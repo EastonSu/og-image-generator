@@ -1,0 +1,108 @@
+{
+  "id": "github",
+  "slug": "github",
+  "seo": {
+    "title": "GitHub OG Image Generator - Create Social Cards for GitHub Projects",
+    "description": "Generate professional Open Graph images for GitHub repositories. Create stunning social cards with GitHub logo, workflows, and developer themes.",
+    "keywords": [
+      "github og image generator",
+      "github social card",
+      "github open graph",
+      "github twitter card",
+      "github meta image"
+    ]
+  },
+  "tech": {
+    "name": "GitHub",
+    "fullName": "GitHub",
+    "category": "tool",
+    "icon": "github",
+    "color": "#181717",
+    "website": "https://github.com",
+    "github": "https://github.com/github"
+  },
+  "content": {
+    "headline": "Create Professional OG Images for GitHub Projects",
+    "subheadline": "Generate social cards that showcase your repositories and contributions",
+    "introduction": "GitHub has become the world's leading platform for software development and collaboration, hosting over 100 million developers and 400 million repositories. Beyond code hosting, GitHub provides CI/CD through Actions, project management, security scanning, and a thriving open source ecosystem. When sharing repository announcements, GitHub Actions workflows, contribution guides, or open source projects, professional OG images help attract contributors and boost visibility across social media.\n\nOur GitHub OG Image Generator features the iconic Octocat logo, themes optimized for workflow files and repository code, and templates perfect for showcasing open source projects. Whether you're announcing a new repository, sharing GitHub Actions tutorials, promoting your project contributions, or explaining Git workflows, create images that resonate with the developer community and stand out in social feeds.",
+    "useCases": [
+      {
+        "title": "Repository Launches",
+        "description": "Create compelling cover images for open source project announcements, library releases, and repository showcases to attract stars and contributors.",
+        "icon": "Star"
+      },
+      {
+        "title": "GitHub Actions",
+        "description": "Generate professional cards for CI/CD workflow tutorials, automation patterns, custom actions, and DevOps pipeline guides.",
+        "icon": "GitBranch"
+      },
+      {
+        "title": "Contribution Guides",
+        "description": "Design engaging thumbnails for open source contribution tutorials, pull request best practices, and community building content.",
+        "icon": "Users"
+      },
+      {
+        "title": "Git Tutorials",
+        "description": "Share Git command guides, branching strategies, merge conflict resolution, and version control best practices with eye-catching images.",
+        "icon": "GitCommit"
+      }
+    ],
+    "features": [
+      {
+        "title": "Official GitHub Branding",
+        "description": "Pre-loaded Octocat logo with the signature dark color (#181717) that matches official brand guidelines, instantly recognizable to developers worldwide."
+      },
+      {
+        "title": "Workflow YAML Support",
+        "description": "Beautiful highlighting for GitHub Actions workflow files, showing jobs, steps, and automation patterns with clear syntax rendering."
+      },
+      {
+        "title": "Developer-Focused Themes",
+        "description": "Curated themes matching GitHub's aesthetic, perfect for code examples, workflow configurations, and technical developer content."
+      },
+      {
+        "title": "Full Stack Integration",
+        "description": "Easily add language icons (JavaScript, Python, Go, Rust) or tool icons (Docker, Vercel) to show what your repository is built with."
+      }
+    ],
+    "codeExample": {
+      "language": "yaml",
+      "filename": ".github/workflows/ci.yml",
+      "code": "name: CI\n\non:\n  push:\n    branches: [main]\n  pull_request:\n    branches: [main]\n\njobs:\n  test:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n      \n      - name: Setup Node.js\n        uses: actions/setup-node@v4\n        with:\n          node-version: '20'\n          \n      - name: Install dependencies\n        run: npm ci\n        \n      - name: Run tests\n        run: npm test",
+      "description": "A GitHub Actions workflow for continuous integration with automated testing"
+    },
+    "faqs": [
+      {
+        "question": "How do I showcase GitHub Actions workflows?",
+        "answer": "Use the 'Code Snippet' template with YAML syntax highlighting for workflow files. Focus on key jobs or interesting automation patterns (5-10 steps). The highlighter beautifully renders GitHub Actions syntax including jobs, steps, and action usage."
+      },
+      {
+        "question": "What template works best for repository announcements?",
+        "answer": "For project launches, use the 'Minimalist' or 'Banner' template with your project name and key value proposition. Add GitHub icon prominently, plus icons for your tech stack. This gives viewers immediate understanding of what the repository offers and what it's built with."
+      },
+      {
+        "question": "Can I create images for open source contribution guides?",
+        "answer": "Absolutely! Use 'Minimalist' template with welcoming text like 'Contributions Welcome' or show contribution workflow code. Add GitHub icon to signal open source context. For technical contribution guides, use 'Code Snippet' to show Git commands or PR workflows."
+      },
+      {
+        "question": "How should I represent Git tutorial content?",
+        "answer": "For Git tutorials, use GitHub branding (Git and GitHub are closely associated). Show Git commands using bash/shell highlighting, or use 'Banner' template to explain concepts. Keep command examples practical and focused on one workflow (branching, merging, rebasing, etc.)."
+      }
+    ],
+    "relatedTechs": ["typescript", "nodejs", "python", "go", "docker", "vscode"]
+  },
+  "preset": {
+    "template": "code-snippet",
+    "theme": "midnight",
+    "sampleTitle": "Automating with GitHub Actions",
+    "sampleSubtitle": "CI/CD workflows for modern development",
+    "sampleCode": "on:\n  push:\n    branches: [main]\n\njobs:\n  build:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n      - run: npm ci\n      - run: npm run build"
+  },
+  "meta": {
+    "priority": 1,
+    "searchVolume": 2700,
+    "status": "published",
+    "createdAt": "2025-12-14",
+    "updatedAt": "2025-12-14"
+  }
+}

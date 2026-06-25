@@ -1,0 +1,108 @@
+{
+  "id": "aws",
+  "slug": "aws",
+  "seo": {
+    "title": "AWS OG Image Generator - Create Social Cards for AWS Projects",
+    "description": "Generate professional Open Graph images for AWS projects. Create stunning social cards with AWS logo, cloud architecture, and modern themes.",
+    "keywords": [
+      "aws og image generator",
+      "aws social card",
+      "aws open graph",
+      "aws twitter card",
+      "amazon web services meta image"
+    ]
+  },
+  "tech": {
+    "name": "AWS",
+    "fullName": "Amazon Web Services",
+    "category": "cloud",
+    "icon": "amazonaws",
+    "color": "#FF9900",
+    "website": "https://aws.amazon.com",
+    "github": "https://github.com/aws"
+  },
+  "content": {
+    "headline": "Create Professional OG Images for AWS Projects",
+    "subheadline": "Generate social cards for the world's leading cloud platform",
+    "introduction": "Amazon Web Services (AWS) has established itself as the world's most comprehensive and broadly adopted cloud platform, offering over 200 fully featured services from data centers globally. From startups to Fortune 500 companies, millions of customers use AWS to lower costs, become more agile, and innovate faster. When sharing AWS tutorials, serverless architectures, infrastructure-as-code guides, or cloud migration strategies, professional OG images help attract cloud engineers and DevOps professionals while boosting engagement.\n\nOur AWS OG Image Generator features the distinctive orange AWS logo, themes optimized for CloudFormation templates and architectural diagrams, and templates perfect for showcasing AWS services and solutions. Whether you're writing about Lambda functions, CDK infrastructure, S3 storage patterns, EC2 deployments, or multi-region architectures, create images that resonate with the AWS community and stand out across social platforms.",
+    "useCases": [
+      {
+        "title": "Serverless Tutorials",
+        "description": "Create compelling cover images for Lambda functions, API Gateway, Step Functions, and serverless architecture pattern guides.",
+        "icon": "Zap"
+      },
+      {
+        "title": "Infrastructure as Code",
+        "description": "Generate professional cards for CloudFormation, AWS CDK, Terraform on AWS, and infrastructure automation tutorials.",
+        "icon": "FileCode"
+      },
+      {
+        "title": "Architecture Patterns",
+        "description": "Design engaging thumbnails for well-architected frameworks, multi-region setups, high availability patterns, and solution architectures.",
+        "icon": "Network"
+      },
+      {
+        "title": "Service Deep Dives",
+        "description": "Share guides for specific AWS services like S3, DynamoDB, RDS, ECS, EKS, or SQS with professional social images.",
+        "icon": "Cloud"
+      }
+    ],
+    "features": [
+      {
+        "title": "Official AWS Branding",
+        "description": "Pre-loaded AWS logo with the signature orange (#FF9900) that matches official brand guidelines, instantly recognizable to cloud professionals."
+      },
+      {
+        "title": "IaC Syntax Support",
+        "description": "Beautiful highlighting for CloudFormation YAML/JSON, AWS CDK TypeScript/Python code, and Terraform configurations for AWS resources."
+      },
+      {
+        "title": "Cloud-Native Themes",
+        "description": "Curated themes designed for infrastructure code, serverless functions, and technical cloud architecture content with excellent readability."
+      },
+      {
+        "title": "Full Stack Integration",
+        "description": "Easily add Node.js, Python, TypeScript, Docker, Kubernetes, or database icons to show your complete AWS application stack."
+      }
+    ],
+    "codeExample": {
+      "language": "typescript",
+      "filename": "lambda.ts",
+      "code": "import { APIGatewayProxyHandler } from 'aws-lambda'\nimport { DynamoDB } from 'aws-sdk'\n\nconst dynamodb = new DynamoDB.DocumentClient()\n\nexport const handler: APIGatewayProxyHandler = async (event) => {\n  const { id } = event.pathParameters || {}\n  \n  const result = await dynamodb.get({\n    TableName: process.env.TABLE_NAME!,\n    Key: { id }\n  }).promise()\n  \n  return {\n    statusCode: 200,\n    body: JSON.stringify(result.Item)\n  }\n}",
+      "description": "An AWS Lambda function with DynamoDB integration for serverless API endpoints"
+    },
+    "faqs": [
+      {
+        "question": "How do I showcase AWS Lambda functions effectively?",
+        "answer": "Use the 'Code Snippet' template with TypeScript, JavaScript, or Python highlighting for Lambda handlers. Keep functions focused on one operation (10-15 lines). Show practical patterns like DynamoDB access, S3 operations, or API Gateway integration for real-world context."
+      },
+      {
+        "question": "What template works best for architecture diagrams?",
+        "answer": "For architecture content, use the 'Banner' or 'Minimalist' template with descriptive titles about your architecture pattern. Add relevant AWS service icons if available. For infrastructure-as-code, use 'Code Snippet' with CloudFormation YAML or CDK code showing resource definitions."
+      },
+      {
+        "question": "Can I create images for AWS CDK tutorials?",
+        "answer": "Absolutely! Use TypeScript or Python syntax highlighting for CDK code. Show stack definitions or construct usage. Add AWS branding prominently and mention 'AWS CDK' in your title. The syntax highlighter beautifully renders CDK's declarative infrastructure patterns."
+      },
+      {
+        "question": "How should I represent multi-service AWS content?",
+        "answer": "For content covering multiple AWS services (e.g., 'Building APIs with Lambda + DynamoDB + API Gateway'), use AWS branding and mention key services in subtitle. Use 'Code Snippet' to show the integration point code, or 'Minimalist' template to list the services architecturally."
+      }
+    ],
+    "relatedTechs": ["typescript", "nodejs", "python", "docker", "kubernetes", "react"]
+  },
+  "preset": {
+    "template": "code-snippet",
+    "theme": "sunset",
+    "sampleTitle": "Serverless APIs on AWS",
+    "sampleSubtitle": "Lambda + API Gateway + DynamoDB",
+    "sampleCode": "export const handler = async (event) => {\n  const data = await dynamodb.get({\n    TableName: 'Users',\n    Key: { id: event.id }\n  }).promise()\n  \n  return { statusCode: 200, body: data }\n}"
+  },
+  "meta": {
+    "priority": 1,
+    "searchVolume": 3100,
+    "status": "published",
+    "createdAt": "2025-12-14",
+    "updatedAt": "2025-12-14"
+  }
+}

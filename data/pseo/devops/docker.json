@@ -1,0 +1,108 @@
+{
+  "id": "docker",
+  "slug": "docker",
+  "seo": {
+    "title": "Docker OG Image Generator - Create Social Cards for Docker Projects",
+    "description": "Generate professional Open Graph images for Docker projects. Create stunning social cards with Docker logo, Dockerfile examples, and container themes.",
+    "keywords": [
+      "docker og image generator",
+      "docker social card",
+      "docker open graph",
+      "docker twitter card",
+      "docker meta image"
+    ]
+  },
+  "tech": {
+    "name": "Docker",
+    "fullName": "Docker",
+    "category": "devops",
+    "icon": "docker",
+    "color": "#2496ED",
+    "website": "https://www.docker.com",
+    "github": "https://github.com/docker"
+  },
+  "content": {
+    "headline": "Create Professional OG Images for Docker Projects",
+    "subheadline": "Generate social cards for containerization and modern deployments",
+    "introduction": "Docker has revolutionized software deployment by making containerization accessible to developers worldwide. By packaging applications with all their dependencies into portable containers, Docker ensures consistent environments from development to production. Adopted by millions of developers and enterprises, Docker has become fundamental to modern DevOps practices, microservices architectures, and cloud-native applications. When sharing Docker tutorials, Dockerfile best practices, multi-stage builds, or containerization strategies, professional OG images help attract DevOps engineers and boost engagement.\n\nOur Docker OG Image Generator features the iconic blue whale logo, themes optimized for Dockerfile syntax and docker-compose configurations, and templates perfect for showcasing container workflows. Whether you're writing about multi-stage builds, Docker Compose orchestration, optimization techniques, or production deployment patterns, create images that resonate with the containerization community and stand out in technical feeds.",
+    "useCases": [
+      {
+        "title": "Dockerfile Tutorials",
+        "description": "Create compelling cover images for Dockerfile best practices, multi-stage builds, layer optimization, and image size reduction guides.",
+        "icon": "FileCode"
+      },
+      {
+        "title": "Docker Compose",
+        "description": "Generate professional cards for multi-container applications, docker-compose configurations, and local development environment setups.",
+        "icon": "Layers"
+      },
+      {
+        "title": "CI/CD Integration",
+        "description": "Design engaging thumbnails for Docker in CI/CD pipelines, GitHub Actions with containers, and automated deployment workflows.",
+        "icon": "GitBranch"
+      },
+      {
+        "title": "Production Patterns",
+        "description": "Share production deployment strategies, security best practices, health checks, and container orchestration patterns with compelling images.",
+        "icon": "Shield"
+      }
+    ],
+    "features": [
+      {
+        "title": "Official Docker Branding",
+        "description": "Pre-loaded whale logo with the signature blue (#2496ED) that matches official brand guidelines, instantly recognizable to DevOps professionals."
+      },
+      {
+        "title": "Dockerfile Syntax Support",
+        "description": "Clean highlighting for Dockerfile commands (FROM, RUN, COPY, CMD, ENTRYPOINT) and docker-compose YAML configurations."
+      },
+      {
+        "title": "DevOps-Focused Themes",
+        "description": "Curated themes that work perfectly for infrastructure code, configuration files, and technical DevOps content with excellent readability."
+      },
+      {
+        "title": "Full Stack Integration",
+        "description": "Easily add Node.js, Python, Go, Kubernetes, PostgreSQL, or CI/CD icons to show your complete containerized infrastructure."
+      }
+    ],
+    "codeExample": {
+      "language": "dockerfile",
+      "filename": "Dockerfile",
+      "code": "# Multi-stage build for Node.js app\nFROM node:20-alpine AS builder\nWORKDIR /app\nCOPY package*.json ./\nRUN npm ci --only=production\nCOPY . .\nRUN npm run build\n\nFROM node:20-alpine\nWORKDIR /app\nCOPY --from=builder /app/dist ./dist\nCOPY --from=builder /app/node_modules ./node_modules\nEXPOSE 3000\nCMD [\"node\", \"dist/index.js\"]",
+      "description": "A multi-stage Dockerfile for building optimized Node.js production images"
+    },
+    "faqs": [
+      {
+        "question": "How do I showcase Dockerfile best practices?",
+        "answer": "Use the 'Code Snippet' template with Dockerfile syntax highlighting. Show multi-stage builds, layer optimization, or security patterns. Keep examples focused (10-15 lines) on one best practice. The highlighter beautifully renders Dockerfile commands and structure."
+      },
+      {
+        "question": "What template works best for docker-compose tutorials?",
+        "answer": "For docker-compose content, use YAML syntax highlighting for the compose file. The 'Code Snippet' template works great for showing service definitions. Alternatively, use 'Split' template - compose config on one side, explanation of the architecture on the other."
+      },
+      {
+        "question": "Can I create images for Docker + CI/CD content?",
+        "answer": "Absolutely! Add GitHub Actions, GitLab CI, or Jenkins icons alongside Docker. Show your CI workflow file (YAML) or Dockerfile used in the pipeline. This helps viewers understand you're covering automated container builds and deployments."
+      },
+      {
+        "question": "How should I represent Docker with Kubernetes?",
+        "answer": "For Docker + Kubernetes content, add both icons prominently. If focusing on container images that will run in K8s, use Docker branding with Dockerfile examples. If covering K8s deployment configs, use Kubernetes branding with YAML manifests referencing container images."
+      }
+    ],
+    "relatedTechs": ["kubernetes", "nodejs", "python", "go", "postgresql", "redis"]
+  },
+  "preset": {
+    "template": "code-snippet",
+    "theme": "ocean",
+    "sampleTitle": "Optimizing Docker Images",
+    "sampleSubtitle": "Multi-stage builds for production-ready containers",
+    "sampleCode": "FROM node:20-alpine AS build\nWORKDIR /app\nCOPY . .\nRUN npm ci && npm run build\n\nFROM node:20-alpine\nCOPY --from=build /app/dist ."
+  },
+  "meta": {
+    "priority": 1,
+    "searchVolume": 2900,
+    "status": "published",
+    "createdAt": "2025-12-14",
+    "updatedAt": "2025-12-14"
+  }
+}

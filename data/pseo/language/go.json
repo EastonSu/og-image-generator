@@ -1,0 +1,108 @@
+{
+  "id": "go",
+  "slug": "go",
+  "seo": {
+    "title": "Go OG Image Generator - Create Social Cards for Golang Projects",
+    "description": "Generate professional Open Graph images for Go projects. Create stunning social cards with Go gopher logo, concurrent code, and clean themes.",
+    "keywords": [
+      "golang og image generator",
+      "go social card",
+      "golang open graph image",
+      "go twitter card",
+      "golang meta image"
+    ]
+  },
+  "tech": {
+    "name": "Go",
+    "fullName": "Go (Golang)",
+    "category": "language",
+    "icon": "go",
+    "color": "#00ADD8",
+    "website": "https://go.dev",
+    "github": "https://github.com/golang/go"
+  },
+  "content": {
+    "headline": "Create Professional OG Images for Go Projects",
+    "subheadline": "Generate social cards that showcase Go's simplicity and performance",
+    "introduction": "Go has established itself as the language of choice for building high-performance backend services, cloud infrastructure, and distributed systems. Developed by Google, Go combines the efficiency of compiled languages with the ease of use of interpreted languages, featuring built-in concurrency and a robust standard library. When sharing Go tutorials, microservice architectures, CLI tools, or performance benchmarks, professional OG images help attract engaged Go developers and increase content visibility.\n\nOur Go OG Image Generator features the distinctive cyan Go branding, themes optimized for showcasing goroutines and concurrent patterns, and support for Go's clean, opinionated syntax. Whether you're writing about channels and goroutines, building REST APIs with Gin or Echo, creating CLI tools with Cobra, or discussing Go's memory model, create images that resonate with the pragmatic Go community.",
+    "useCases": [
+      {
+        "title": "Microservices Tutorials",
+        "description": "Create compelling cover images for Go microservices, gRPC services, distributed systems, and cloud-native application development guides.",
+        "icon": "Server"
+      },
+      {
+        "title": "CLI Tool Showcases",
+        "description": "Generate professional cards for Go CLI applications, command-line utilities, and developer tools built with Cobra or other frameworks.",
+        "icon": "Terminal"
+      },
+      {
+        "title": "Concurrency Patterns",
+        "description": "Design engaging thumbnails for content about goroutines, channels, select statements, and Go's concurrency primitives.",
+        "icon": "Zap"
+      },
+      {
+        "title": "Performance Content",
+        "description": "Share benchmarks, optimization techniques, profiling guides, and performance comparisons with eye-catching social images.",
+        "icon": "Gauge"
+      }
+    ],
+    "features": [
+      {
+        "title": "Official Go Branding",
+        "description": "Pre-loaded Go logo with the signature cyan (#00ADD8) that matches official brand guidelines, making your content instantly recognizable to Gophers."
+      },
+      {
+        "title": "Concurrency Highlighting",
+        "description": "Beautiful syntax highlighting optimized for Go patterns including goroutines, channels, select statements, and struct methods."
+      },
+      {
+        "title": "Clean, Minimalist Themes",
+        "description": "Curated themes that match Go's philosophy of simplicity and readability, perfect for showcasing idiomatic Go code."
+      },
+      {
+        "title": "DevOps Integration",
+        "description": "Easily add Docker, Kubernetes, PostgreSQL, or gRPC icons to represent your complete Go infrastructure stack."
+      }
+    ],
+    "codeExample": {
+      "language": "go",
+      "filename": "server.go",
+      "code": "package main\n\nimport (\n    \"net/http\"\n    \"github.com/gin-gonic/gin\"\n)\n\nfunc main() {\n    r := gin.Default()\n    \n    r.GET(\"/users/:id\", func(c *gin.Context) {\n        id := c.Param(\"id\")\n        user, err := db.GetUser(id)\n        if err != nil {\n            c.JSON(500, gin.H{\"error\": err.Error()})\n            return\n        }\n        c.JSON(200, user)\n    })\n    \n    r.Run(\":8080\")\n}",
+      "description": "A simple Go HTTP server using Gin framework with error handling"
+    },
+    "faqs": [
+      {
+        "question": "How do I showcase goroutines and concurrency?",
+        "answer": "Use the 'Code Snippet' template with code showing goroutine usage, channels, or select statements. Keep examples focused on the concurrency pattern you're demonstrating (10-15 lines). The cyan Go theme works great with code examples showing concurrent operations."
+      },
+      {
+        "question": "What template works best for CLI tool announcements?",
+        "answer": "The 'Minimalist' template is perfect for CLI tools - prominently display your tool name and key feature. Alternatively, use 'Code Snippet' to show a quick usage example. The Go gopher logo immediately signals it's a Go tool."
+      },
+      {
+        "question": "Can I create images for gRPC or microservices content?",
+        "answer": "Absolutely! For gRPC content, add relevant icons (gRPC doesn't have a simple-icons entry, but use Go + cloud icons). Use 'Code Snippet' for service definitions or handlers. For microservices architecture, the 'Banner' template with descriptive text works well."
+      },
+      {
+        "question": "How should I represent Go web frameworks?",
+        "answer": "For framework-specific content (Gin, Echo, Fiber), use the Go icon prominently and show framework code in your snippet. The syntax highlighter renders Go's HTTP handler patterns beautifully, making framework usage clear to viewers."
+      }
+    ],
+    "relatedTechs": ["docker", "kubernetes", "postgresql", "redis", "nodejs", "typescript"]
+  },
+  "preset": {
+    "template": "code-snippet",
+    "theme": "ocean",
+    "sampleTitle": "Building Scalable Services with Go",
+    "sampleSubtitle": "Concurrent, performant backends made simple",
+    "sampleCode": "go func() {\n    for msg := range messages {\n        process(msg)\n    }\n}()\n\nmessages <- \"Hello, Gophers!\""
+  },
+  "meta": {
+    "priority": 1,
+    "searchVolume": 2200,
+    "status": "published",
+    "createdAt": "2025-12-14",
+    "updatedAt": "2025-12-14"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "nextjs",
+  "slug": "nextjs",
+  "seo": {
+    "title": "Next.js OG Image Generator - Create Social Cards for Next.js Projects",
+    "description": "Generate professional Open Graph images for Next.js applications. Create stunning social cards with Next.js logo, React Server Components, and modern themes.",
+    "keywords": [
+      "nextjs og image generator",
+      "next.js social card",
+      "nextjs open graph",
+      "nextjs twitter card",
+      "next.js meta image"
+    ]
+  },
+  "tech": {
+    "name": "Next.js",
+    "fullName": "Next.js",
+    "category": "frontend",
+    "icon": "nextdotjs",
+    "color": "#000000",
+    "website": "https://nextjs.org",
+    "github": "https://github.com/vercel/next.js"
+  },
+  "content": {
+    "headline": "Create Professional OG Images for Next.js Applications",
+    "subheadline": "Generate social cards that showcase the power of the React framework for production",
+    "introduction": "Next.js has become the de facto standard for building production-grade React applications, powering everything from small startups to enterprise platforms. With features like Server Components, App Router, and built-in optimization, Next.js enables developers to build fast, SEO-friendly applications at scale. When sharing your Next.js tutorials, announcing new app releases, or promoting your full-stack projects, professional OG images significantly boost social engagement and click-through rates.\n\nOur Next.js OG Image Generator provides specialized templates featuring the iconic black Next.js logo, support for showcasing React Server Components and App Router code, and themes that match Next.js's modern aesthetic. Whether you're writing about the new App Router, demonstrating server actions, sharing performance optimization tips, or announcing your SaaS launch, create images that resonate with the Next.js community and stand out in social feeds.",
+    "useCases": [
+      {
+        "title": "App Router Tutorials",
+        "description": "Create compelling cover images for tutorials about Next.js 13+ App Router, Server Components, streaming, and parallel routes on your blog or dev.to.",
+        "icon": "BookOpen"
+      },
+      {
+        "title": "Full-Stack Projects",
+        "description": "Generate professional cards for your Next.js SaaS applications, showcasing the complete stack from React frontend to API routes and database integrations.",
+        "icon": "Server"
+      },
+      {
+        "title": "Performance Guides",
+        "description": "Design engaging thumbnails for content about Next.js optimization, Image component, font optimization, and bundle analysis techniques.",
+        "icon": "Sparkles"
+      },
+      {
+        "title": "Launch Announcements",
+        "description": "Share product launches, new feature releases, and version updates with branded images that capture Next.js's professional identity.",
+        "icon": "Share2"
+      }
+    ],
+    "features": [
+      {
+        "title": "Official Next.js Branding",
+        "description": "Pre-loaded Next.js logo with the signature black (#000) that matches official brand guidelines, ensuring your content looks authentic and recognizable."
+      },
+      {
+        "title": "App Router Code Support",
+        "description": "Beautiful syntax highlighting for Next.js 13+ patterns including Server Components, async components, generateMetadata, and server actions."
+      },
+      {
+        "title": "Modern Dark Themes",
+        "description": "Curated dark themes that complement Next.js's sleek branding, perfect for showcasing code with professional aesthetics."
+      },
+      {
+        "title": "Vercel Integration Ready",
+        "description": "Easily add Vercel, React, TypeScript, Tailwind CSS, or Prisma icons to represent your complete Next.js technology stack."
+      }
+    ],
+    "codeExample": {
+      "language": "tsx",
+      "filename": "app/blog/[slug]/page.tsx",
+      "code": "export async function generateMetadata({ params }) {\n  const post = await getPost(params.slug)\n  return {\n    title: post.title,\n    description: post.excerpt,\n    openGraph: {\n      images: [post.coverImage],\n    },\n  }\n}\n\nexport default async function BlogPost({ params }) {\n  const post = await getPost(params.slug)\n  return <article>{post.content}</article>\n}",
+      "description": "A Next.js App Router page with server-side metadata generation and async components"
+    },
+    "faqs": [
+      {
+        "question": "Can I showcase both Pages Router and App Router code?",
+        "answer": "Absolutely! Our syntax highlighter supports both Next.js routing paradigms. For App Router content, the code highlighting properly renders async components, Server Components, and metadata APIs. For Pages Router, it handles getStaticProps, getServerSideProps, and traditional page components perfectly."
+      },
+      {
+        "question": "What template works best for Next.js SaaS launches?",
+        "answer": "For product launches, we recommend the 'Minimalist' or 'Split' template. These provide clean, professional layouts that work great for marketing content. Use the Next.js logo prominently, add a compelling headline about your product, and consider including supporting tech icons like Vercel, Stripe, or your database of choice."
+      },
+      {
+        "question": "How do I create images for Next.js performance content?",
+        "answer": "For performance-focused content, use the 'Code Snippet' template to showcase your optimization code, or use metrics-focused templates to highlight performance improvements. Dark themes like 'Ocean' or 'Aurora' work great for technical performance content and provide excellent contrast for code."
+      },
+      {
+        "question": "Should I include Vercel in Next.js images?",
+        "answer": "If your content involves deployment, hosting, or you're leveraging Vercel-specific features (like Edge Functions, Analytics, or Speed Insights), adding the Vercel icon alongside Next.js helps viewers understand the full context. For pure Next.js framework content, the Next.js logo alone is sufficient."
+      }
+    ],
+    "relatedTechs": ["react", "typescript", "vercel", "tailwindcss", "nodejs", "postgresql"]
+  },
+  "preset": {
+    "template": "code-snippet",
+    "theme": "midnight",
+    "sampleTitle": "Building with Next.js App Router",
+    "sampleSubtitle": "Server Components and streaming in production",
+    "sampleCode": "export default async function Page() {\n  const data = await fetch('...')\n  return <Dashboard data={data} />\n}"
+  },
+  "meta": {
+    "priority": 1,
+    "searchVolume": 3200,
+    "status": "published",
+    "createdAt": "2025-12-14",
+    "updatedAt": "2025-12-14"
+  }
+}

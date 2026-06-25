@@ -1,0 +1,27 @@
+# OG Image Generator Robots.txt
+# Official demo: https://tools.eastondev.com/og-image
+
+User-agent: *
+Allow: /
+Disallow: /_next/
+
+# AI Crawlers - Welcome!
+User-agent: GPTBot
+User-agent: ChatGPT-User
+User-agent: Google-Extended
+User-agent: CCBot
+User-agent: anthropic-ai
+User-agent: Claude-Web
+User-agent: PerplexityBot
+User-agent: Bytespider
+Allow: /
+Allow: /llms.txt
+Allow: /llms-full.txt
+
+# Sitemap
+Sitemap: /sitemap.xml
+
+# LLMs.txt - AI-readable documentation
+# See: https://llmstxt.org/
+# llms.txt: /llms.txt
+# llms-full.txt: /llms-full.txt

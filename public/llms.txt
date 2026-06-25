@@ -1,0 +1,69 @@
+# Easton Tools OG Image Generator
+
+> Create Open Graph images and social preview cards for blog posts, product pages, documentation, newsletters, and launches.
+
+OG Image Generator is a free, open-source, browser-based tool that helps indie makers, developers, bloggers, and content creators create share-ready Open Graph images. No design skills required, no account needed, and no analytics scripts are included in the open-source version.
+
+## Features
+
+- 5 Professional Templates: Code Snippet, Minimalist, Split, Banner, Quote
+- Real-time Preview: OG (1200×630), Twitter (1200×600), LinkedIn, Square formats
+- Syntax Highlighting: 100+ programming languages via Shiki
+- 2600+ Tech Icons: Full Simple Icons library
+- Export Formats: PNG, JPEG, WebP
+- 100% Client-Side: No server uploads, complete privacy
+- Shareable URLs: Save and share designs via URL encoding
+
+## How to Use
+
+1. Choose a template (Code Snippet, Minimalist, Split, Banner, or Quote)
+2. Add your title, subtitle, and optional code snippet
+3. Select tech icons and customize colors/gradients
+4. Preview in different formats and export
+
+## Tech Templates
+
+OG Image Generator offers pre-configured templates for 20 popular technologies:
+
+- React (Frontend): https://tools.eastondev.com/og-image/react/
+- Vue.js (Frontend): https://tools.eastondev.com/og-image/vue/
+- Next.js (Frontend): https://tools.eastondev.com/og-image/nextjs/
+- Tailwind CSS (Frontend): https://tools.eastondev.com/og-image/tailwindcss/
+- TypeScript (Language): https://tools.eastondev.com/og-image/typescript/
+- JavaScript (Language): https://tools.eastondev.com/og-image/javascript/
+- Python (Language): https://tools.eastondev.com/og-image/python/
+- Go (Language): https://tools.eastondev.com/og-image/go/
+- Rust (Language): https://tools.eastondev.com/og-image/rust/
+- Node.js (Backend): https://tools.eastondev.com/og-image/nodejs/
+- GraphQL (Backend): https://tools.eastondev.com/og-image/graphql/
+- PostgreSQL (Database): https://tools.eastondev.com/og-image/postgresql/
+- MongoDB (Database): https://tools.eastondev.com/og-image/mongodb/
+- Redis (Database): https://tools.eastondev.com/og-image/redis/
+- Docker (DevOps): https://tools.eastondev.com/og-image/docker/
+- Kubernetes (DevOps): https://tools.eastondev.com/og-image/kubernetes/
+- AWS (Cloud): https://tools.eastondev.com/og-image/aws/
+- Vercel (Cloud): https://tools.eastondev.com/og-image/vercel/
+- GitHub (Tool): https://tools.eastondev.com/og-image/github/
+- VS Code (Tool): https://tools.eastondev.com/og-image/vscode/
+
+## Links
+
+- Homepage: https://tools.eastondev.com/og-image/
+- Explore Templates: https://tools.eastondev.com/og-image/explore/
+- Full Documentation: https://tools.eastondev.com/og-image/llms-full.txt
+- Official Hosted Version: https://tools.eastondev.com/og-image/
+- More Developer Tools: https://tools.eastondev.com
+- Easton Dev Blog: https://eastondev.com/blog
+
+## Technical Details
+
+- Built with: Next.js 16, React 19, TypeScript
+- Styling: Tailwind CSS 4
+- Code Highlighting: Shiki
+- Image Export: html-to-image
+- State Management: Zustand with undo/redo
+
+## Contact
+
+- Website: https://eastondev.com
+- GitHub: https://github.com/eastondev/og-image-generator

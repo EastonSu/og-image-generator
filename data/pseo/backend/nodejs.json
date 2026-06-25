@@ -1,0 +1,108 @@
+{
+  "id": "nodejs",
+  "slug": "nodejs",
+  "seo": {
+    "title": "Node.js OG Image Generator - Create Social Cards for Node.js Projects",
+    "description": "Generate professional Open Graph images for Node.js applications. Create stunning social cards with Node.js logo, async code, and server-side themes.",
+    "keywords": [
+      "nodejs og image generator",
+      "node.js social card",
+      "nodejs open graph",
+      "node twitter card",
+      "nodejs meta image"
+    ]
+  },
+  "tech": {
+    "name": "Node.js",
+    "fullName": "Node.js",
+    "category": "backend",
+    "icon": "nodedotjs",
+    "color": "#5FA04E",
+    "website": "https://nodejs.org",
+    "github": "https://github.com/nodejs/node"
+  },
+  "content": {
+    "headline": "Create Professional OG Images for Node.js Applications",
+    "subheadline": "Generate social cards that showcase the power of JavaScript on the server",
+    "introduction": "Node.js has transformed JavaScript from a browser-only language into a full-stack powerhouse, enabling developers to build scalable backend services, APIs, CLI tools, and real-time applications. With its event-driven architecture and vast npm ecosystem, Node.js powers millions of applications from startups to Fortune 500 companies. When sharing Node.js tutorials, API documentation, package announcements, or backend architecture insights, professional OG images help your content stand out and attract engaged developer audiences.\n\nOur Node.js OG Image Generator features the distinctive green Node.js logo, themes optimized for backend code and API examples, and support for showcasing async/await patterns, Express routes, and module systems. Whether you're writing about microservices, real-time WebSocket servers, CLI tool development, or npm package releases, create images that resonate with the Node.js community and drive engagement across social platforms.",
+    "useCases": [
+      {
+        "title": "API Documentation",
+        "description": "Create professional cover images for REST API guides, Express.js tutorials, and backend architecture documentation that developers will want to explore.",
+        "icon": "Server"
+      },
+      {
+        "title": "Package Announcements",
+        "description": "Generate eye-catching cards for npm package releases, utility libraries, and open source tools to boost discovery and adoption.",
+        "icon": "Package"
+      },
+      {
+        "title": "Backend Tutorials",
+        "description": "Design engaging thumbnails for content about async patterns, streams, worker threads, performance optimization, and Node.js internals.",
+        "icon": "Code"
+      },
+      {
+        "title": "Real-time Applications",
+        "description": "Showcase WebSocket servers, Socket.io implementations, and event-driven architectures with images that capture Node.js's non-blocking nature.",
+        "icon": "Zap"
+      }
+    ],
+    "features": [
+      {
+        "title": "Official Node.js Branding",
+        "description": "Pre-loaded Node.js logo with the authentic green (#5FA04E) that matches official brand guidelines, making your backend content instantly recognizable."
+      },
+      {
+        "title": "Async/Await Highlighting",
+        "description": "Beautiful syntax highlighting optimized for modern Node.js patterns including async/await, promises, ES modules, and TypeScript support."
+      },
+      {
+        "title": "Backend-Focused Themes",
+        "description": "Curated dark themes that work perfectly for server-side code, API endpoints, and technical backend content that Node.js developers expect."
+      },
+      {
+        "title": "Full Stack Integration",
+        "description": "Easily add Express, NestJS, MongoDB, PostgreSQL, or TypeScript icons to represent your complete Node.js technology stack."
+      }
+    ],
+    "codeExample": {
+      "language": "javascript",
+      "filename": "server.js",
+      "code": "import express from 'express'\nimport { createServer } from 'http'\n\nconst app = express()\nconst server = createServer(app)\n\napp.get('/api/users/:id', async (req, res) => {\n  const user = await db.users.findById(req.params.id)\n  res.json(user)\n})\n\nserver.listen(3000, () => {\n  console.log('Server running on port 3000')\n})",
+      "description": "A modern Node.js Express server with async route handlers and ES modules"
+    },
+    "faqs": [
+      {
+        "question": "Should I use JavaScript or TypeScript syntax for Node.js images?",
+        "answer": "Both work great! If your content is TypeScript-focused, use .ts extension and TypeScript syntax highlighting. For pure Node.js or JavaScript content, use .js or .mjs. Our highlighter supports CommonJS (require/module.exports) and ES modules (import/export) equally well."
+      },
+      {
+        "question": "What template works best for npm package announcements?",
+        "answer": "For package announcements, the 'Minimalist' template works excellently - it puts focus on your package name and key value proposition. Alternatively, use 'Code Snippet' to show a quick usage example. Consider adding the npm icon alongside Node.js to indicate it's an installable package."
+      },
+      {
+        "question": "How do I showcase API endpoints effectively?",
+        "answer": "Use the 'Code Snippet' template with Express route examples or API handler code. Keep it focused on 1-2 endpoints to maintain readability. The 'Split' template also works well - show the endpoint path on one side and example response on the other."
+      },
+      {
+        "question": "Can I represent microservices architectures?",
+        "answer": "Yes! For microservices content, consider using the 'Banner' template with a descriptive title, and add relevant icons (Node.js + Docker + Kubernetes + your database). This gives viewers an immediate understanding of the architecture you're discussing."
+      }
+    ],
+    "relatedTechs": ["typescript", "javascript", "mongodb", "postgresql", "docker", "react"]
+  },
+  "preset": {
+    "template": "code-snippet",
+    "theme": "forest",
+    "sampleTitle": "Building Scalable APIs with Node.js",
+    "sampleSubtitle": "Event-driven architecture for modern backends",
+    "sampleCode": "app.post('/api/webhook', async (req, res) => {\n  const event = await validateWebhook(req)\n  await processEvent(event)\n  res.sendStatus(200)\n})"
+  },
+  "meta": {
+    "priority": 1,
+    "searchVolume": 2600,
+    "status": "published",
+    "createdAt": "2025-12-14",
+    "updatedAt": "2025-12-14"
+  }
+}

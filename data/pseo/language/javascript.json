@@ -1,0 +1,108 @@
+{
+  "id": "javascript",
+  "slug": "javascript",
+  "seo": {
+    "title": "JavaScript OG Image Generator - Create Social Cards for JS Projects",
+    "description": "Generate professional Open Graph images for JavaScript projects. Create stunning social cards with JS logo, modern code patterns, and vibrant themes.",
+    "keywords": [
+      "javascript og image generator",
+      "javascript social card",
+      "js open graph image",
+      "javascript twitter card",
+      "js meta image generator"
+    ]
+  },
+  "tech": {
+    "name": "JavaScript",
+    "fullName": "JavaScript",
+    "category": "language",
+    "icon": "javascript",
+    "color": "#F7DF1E",
+    "website": "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+    "github": "https://github.com/tc39"
+  },
+  "content": {
+    "headline": "Create Engaging OG Images for JavaScript Projects",
+    "subheadline": "Generate social cards that showcase the world's most popular programming language",
+    "introduction": "JavaScript has evolved from a simple browser scripting language into the backbone of modern web development, powering everything from interactive frontends to scalable backend services. As the most widely used programming language globally, JavaScript content consistently attracts massive developer audiences across blogs, social media, and educational platforms. When sharing JavaScript tutorials, framework comparisons, ES2024 features, or coding tips, professional OG images can dramatically improve click-through rates and social engagement.\n\nOur JavaScript OG Image Generator features the iconic yellow JS logo, themes optimized for showcasing modern JavaScript patterns, and support for ES6+ syntax, async/await, and functional programming. Whether you're writing about vanilla JavaScript DOM manipulation, array methods, promises, closures, or new ECMAScript proposals, create images that resonate with the vast JavaScript community and stand out in social feeds.",
+    "useCases": [
+      {
+        "title": "Language Tutorials",
+        "description": "Create compelling cover images for JavaScript fundamentals, ES6+ features, async patterns, and coding best practices on your blog or course platform.",
+        "icon": "BookOpen"
+      },
+      {
+        "title": "Algorithm & DSA Content",
+        "description": "Generate engaging cards for algorithms, data structures, coding challenges, and LeetCode solutions written in JavaScript.",
+        "icon": "Code"
+      },
+      {
+        "title": "Framework Comparisons",
+        "description": "Design professional thumbnails for content comparing React vs Vue, vanilla JS vs frameworks, or discussing the JavaScript ecosystem.",
+        "icon": "ArrowRightLeft"
+      },
+      {
+        "title": "Tips & Tricks",
+        "description": "Share quick JavaScript tips, lesser-known features, performance optimizations, and debugging techniques with eye-catching social cards.",
+        "icon": "Sparkles"
+      }
+    ],
+    "features": [
+      {
+        "title": "Official JS Yellow",
+        "description": "Pre-loaded JavaScript logo with the signature yellow (#F7DF1E) that developers recognize instantly, ensuring your content stands out with authentic branding."
+      },
+      {
+        "title": "Modern Syntax Support",
+        "description": "Beautiful highlighting for ES6+, destructuring, arrow functions, async/await, optional chaining, nullish coalescing, and latest ECMAScript features."
+      },
+      {
+        "title": "Versatile Templates",
+        "description": "Templates that work for any JavaScript content - from browser APIs to Node.js, from vanilla JS to framework code."
+      },
+      {
+        "title": "Framework Integration",
+        "description": "Easily add React, Vue, Node.js, TypeScript, or Deno icons to show your JavaScript stack or cross-platform content."
+      }
+    ],
+    "codeExample": {
+      "language": "javascript",
+      "filename": "utils.js",
+      "code": "// Debounce function for performance\nconst debounce = (fn, delay) => {\n  let timeoutId\n  return (...args) => {\n    clearTimeout(timeoutId)\n    timeoutId = setTimeout(() => {\n      fn.apply(this, args)\n    }, delay)\n  }\n}\n\n// Usage example\nconst handleSearch = debounce((query) => {\n  fetchResults(query)\n}, 300)",
+      "description": "A practical debounce utility demonstrating closures and higher-order functions in JavaScript"
+    },
+    "faqs": [
+      {
+        "question": "Should I use JavaScript or TypeScript for code examples?",
+        "answer": "Use JavaScript (.js) when your content focuses on core language features, DOM APIs, or vanilla JS patterns. Use TypeScript (.ts) when discussing type safety, interfaces, or TypeScript-specific features. Both are fully supported with proper syntax highlighting."
+      },
+      {
+        "question": "What template works best for algorithm tutorials?",
+        "answer": "The 'Code Snippet' template is ideal for algorithms - it provides ample space for code with clear syntax highlighting. Use a clean theme like 'GitHub Dark' or 'One Dark' for maximum readability. Keep algorithms focused (15 lines or less) for social preview sizes."
+      },
+      {
+        "question": "How do I create images for JavaScript tips & tricks?",
+        "answer": "For quick tips, the 'Minimalist' or 'Banner' template works great. Put the tip as your title (e.g., 'Use Optional Chaining for Safer Code'), add a short code example if space allows, and use vibrant themes to catch attention in feeds."
+      },
+      {
+        "question": "Can I showcase browser APIs and DOM manipulation?",
+        "answer": "Absolutely! Use JavaScript syntax highlighting for Web APIs like Fetch, Intersection Observer, or DOM methods. Consider adding a browser icon (Chrome/Firefox) as secondary icon to indicate browser-specific content. The code highlighter beautifully renders DOM API calls."
+      }
+    ],
+    "relatedTechs": ["typescript", "nodejs", "react", "vue", "nextjs", "github"]
+  },
+  "preset": {
+    "template": "code-snippet",
+    "theme": "aurora",
+    "sampleTitle": "Modern JavaScript Patterns",
+    "sampleSubtitle": "ES6+ features for cleaner, more powerful code",
+    "sampleCode": "const users = await fetch('/api/users')\n  .then(res => res.json())\n  .then(data => data.filter(u => u.active))\n\nconst names = users.map(({ name }) => name)"
+  },
+  "meta": {
+    "priority": 1,
+    "searchVolume": 3500,
+    "status": "published",
+    "createdAt": "2025-12-14",
+    "updatedAt": "2025-12-14"
+  }
+}

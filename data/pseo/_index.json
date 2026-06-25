@@ -1,0 +1,168 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2025-12-14",
+  "totalCount": 20,
+  "publishedCount": 20,
+  "techs": [
+    {
+      "id": "react",
+      "slug": "react",
+      "name": "React",
+      "category": "frontend",
+      "status": "published",
+      "priority": 1
+    },
+    {
+      "id": "vue",
+      "slug": "vue",
+      "name": "Vue.js",
+      "category": "frontend",
+      "status": "published",
+      "priority": 1
+    },
+    {
+      "id": "nextjs",
+      "slug": "nextjs",
+      "name": "Next.js",
+      "category": "frontend",
+      "status": "published",
+      "priority": 1
+    },
+    {
+      "id": "tailwindcss",
+      "slug": "tailwindcss",
+      "name": "Tailwind CSS",
+      "category": "frontend",
+      "status": "published",
+      "priority": 1
+    },
+    {
+      "id": "typescript",
+      "slug": "typescript",
+      "name": "TypeScript",
+      "category": "language",
+      "status": "published",
+      "priority": 1
+    },
+    {
+      "id": "javascript",
+      "slug": "javascript",
+      "name": "JavaScript",
+      "category": "language",
+      "status": "published",
+      "priority": 1
+    },
+    {
+      "id": "python",
+      "slug": "python",
+      "name": "Python",
+      "category": "language",
+      "status": "published",
+      "priority": 1
+    },
+    {
+      "id": "go",
+      "slug": "go",
+      "name": "Go",
+      "category": "language",
+      "status": "published",
+      "priority": 1
+    },
+    {
+      "id": "rust",
+      "slug": "rust",
+      "name": "Rust",
+      "category": "language",
+      "status": "published",
+      "priority": 1
+    },
+    {
+      "id": "nodejs",
+      "slug": "nodejs",
+      "name": "Node.js",
+      "category": "backend",
+      "status": "published",
+      "priority": 1
+    },
+    {
+      "id": "graphql",
+      "slug": "graphql",
+      "name": "GraphQL",
+      "category": "backend",
+      "status": "published",
+      "priority": 1
+    },
+    {
+      "id": "postgresql",
+      "slug": "postgresql",
+      "name": "PostgreSQL",
+      "category": "database",
+      "status": "published",
+      "priority": 1
+    },
+    {
+      "id": "mongodb",
+      "slug": "mongodb",
+      "name": "MongoDB",
+      "category": "database",
+      "status": "published",
+      "priority": 1
+    },
+    {
+      "id": "redis",
+      "slug": "redis",
+      "name": "Redis",
+      "category": "database",
+      "status": "published",
+      "priority": 1
+    },
+    {
+      "id": "docker",
+      "slug": "docker",
+      "name": "Docker",
+      "category": "devops",
+      "status": "published",
+      "priority": 1
+    },
+    {
+      "id": "kubernetes",
+      "slug": "kubernetes",
+      "name": "Kubernetes",
+      "category": "devops",
+      "status": "published",
+      "priority": 1
+    },
+    {
+      "id": "aws",
+      "slug": "aws",
+      "name": "AWS",
+      "category": "cloud",
+      "status": "published",
+      "priority": 1
+    },
+    {
+      "id": "vercel",
+      "slug": "vercel",
+      "name": "Vercel",
+      "category": "cloud",
+      "status": "published",
+      "priority": 1
+    },
+    {
+      "id": "github",
+      "slug": "github",
+      "name": "GitHub",
+      "category": "tool",
+      "status": "published",
+      "priority": 1
+    },
+    {
+      "id": "vscode",
+      "slug": "vscode",
+      "name": "VS Code",
+      "category": "tool",
+      "status": "published",
+      "priority": 1
+    }
+  ]
+}

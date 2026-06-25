@@ -1,0 +1,108 @@
+{
+  "id": "python",
+  "slug": "python",
+  "seo": {
+    "title": "Python OG Image Generator - Create Social Cards for Python Projects",
+    "description": "Generate professional Open Graph images for Python projects. Create stunning social cards with Python logo, clean code examples, and elegant themes.",
+    "keywords": [
+      "python og image generator",
+      "python social card",
+      "python open graph image",
+      "python twitter card",
+      "python meta image"
+    ]
+  },
+  "tech": {
+    "name": "Python",
+    "fullName": "Python",
+    "category": "language",
+    "icon": "python",
+    "color": "#3776AB",
+    "website": "https://www.python.org",
+    "github": "https://github.com/python/cpython"
+  },
+  "content": {
+    "headline": "Design Professional OG Images for Python Projects",
+    "subheadline": "Create elegant social cards that reflect Python's simplicity and power",
+    "introduction": "Python has become one of the most influential programming languages, dominating fields from web development to data science, machine learning, automation, and scientific computing. Known for its readable syntax and 'batteries included' philosophy, Python attracts millions of developers worldwide. When sharing Python tutorials, data science notebooks, Django applications, or machine learning models, compelling OG images can significantly boost engagement and help your content reach the right audience.\n\nOur Python OG Image Generator features the iconic blue and yellow Python logo, clean themes that match Python's elegant aesthetic, and templates optimized for showcasing Pythonic code patterns. Whether you're writing about list comprehensions, decorators, async/await, pandas dataframes, or FastAPI endpoints, create images that resonate with the Python community and stand out across social platforms.",
+    "useCases": [
+      {
+        "title": "Data Science Tutorials",
+        "description": "Create compelling cover images for pandas, NumPy, matplotlib tutorials, Jupyter notebooks, and data analysis guides that data scientists will want to read.",
+        "icon": "BarChart"
+      },
+      {
+        "title": "Web Framework Content",
+        "description": "Generate professional cards for Django, FastAPI, Flask tutorials, API development guides, and full-stack Python application showcases.",
+        "icon": "Server"
+      },
+      {
+        "title": "Machine Learning Projects",
+        "description": "Design engaging thumbnails for ML tutorials, scikit-learn guides, TensorFlow/PyTorch models, and AI project announcements.",
+        "icon": "Brain"
+      },
+      {
+        "title": "Automation Scripts",
+        "description": "Share Python automation tools, CLI applications, scripting tips, and DevOps utilities with eye-catching social images.",
+        "icon": "Zap"
+      }
+    ],
+    "features": [
+      {
+        "title": "Official Python Branding",
+        "description": "Pre-loaded Python logo with the authentic blue (#3776AB) and yellow colors that match official brand guidelines, making your content instantly recognizable."
+      },
+      {
+        "title": "Pythonic Code Highlighting",
+        "description": "Beautiful syntax highlighting optimized for Python patterns including comprehensions, decorators, type hints, async/await, and dataclasses."
+      },
+      {
+        "title": "Clean, Readable Themes",
+        "description": "Curated themes that emphasize code readability and match Python's philosophy of beautiful, simple code that's easy to understand."
+      },
+      {
+        "title": "Ecosystem Integration",
+        "description": "Easily add Django, FastAPI, pandas, NumPy, or PostgreSQL icons to represent your complete Python technology stack."
+      }
+    ],
+    "codeExample": {
+      "language": "python",
+      "filename": "api.py",
+      "code": "from fastapi import FastAPI\nfrom pydantic import BaseModel\n\napp = FastAPI()\n\nclass User(BaseModel):\n    name: str\n    email: str\n    age: int\n\n@app.post(\"/users\")\nasync def create_user(user: User):\n    # Save to database\n    await db.users.insert(user.dict())\n    return {\"message\": \"User created\", \"user\": user}",
+      "description": "A FastAPI endpoint demonstrating type hints, async handlers, and Pydantic models"
+    },
+    "faqs": [
+      {
+        "question": "What template works best for data science content?",
+        "answer": "For data science tutorials, use the 'Code Snippet' template to showcase pandas dataframe operations or visualization code. The 'Split' template also works well - show the code on one side and describe the insight on the other. Consider adding pandas or NumPy icons alongside Python."
+      },
+      {
+        "question": "How do I create images for Django or FastAPI projects?",
+        "answer": "Add the framework-specific icon (Django or FastAPI doesn't have simple-icons entry, but you can use Python icon prominently). Use the 'Code Snippet' template to show route handlers or model definitions. For API documentation, the 'Minimalist' template with endpoint names works great."
+      },
+      {
+        "question": "Can I showcase Jupyter notebooks?",
+        "answer": "Yes! Use Python syntax highlighting for notebook code cells. For data visualization content, consider using the 'Split' template - code on one side, description of the visualization on the other. The orange Jupyter logo pairs well with Python's blue."
+      },
+      {
+        "question": "What's best for machine learning tutorials?",
+        "answer": "The 'Code Snippet' template is ideal for ML code (model training, sklearn pipelines, etc.). Use descriptive titles like 'Building a Neural Network in PyTorch' and keep code examples focused on the most interesting parts (model architecture, training loop, etc.)."
+      }
+    ],
+    "relatedTechs": ["javascript", "typescript", "postgresql", "docker", "mongodb", "react"]
+  },
+  "preset": {
+    "template": "code-snippet",
+    "theme": "ocean",
+    "sampleTitle": "Building Modern APIs with Python",
+    "sampleSubtitle": "Type-safe, async endpoints with FastAPI",
+    "sampleCode": "@app.get(\"/items/{item_id}\")\nasync def read_item(item_id: int):\n    item = await db.get(item_id)\n    return item"
+  },
+  "meta": {
+    "priority": 1,
+    "searchVolume": 4200,
+    "status": "published",
+    "createdAt": "2025-12-14",
+    "updatedAt": "2025-12-14"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "mongodb",
+  "slug": "mongodb",
+  "seo": {
+    "title": "MongoDB OG Image Generator - Create Social Cards for MongoDB Projects",
+    "description": "Generate professional Open Graph images for MongoDB projects. Create stunning social cards with MongoDB logo, query examples, and modern themes.",
+    "keywords": [
+      "mongodb og image generator",
+      "mongodb social card",
+      "mongodb open graph",
+      "mongodb twitter card",
+      "mongodb meta image"
+    ]
+  },
+  "tech": {
+    "name": "MongoDB",
+    "fullName": "MongoDB",
+    "category": "database",
+    "icon": "mongodb",
+    "color": "#47A248",
+    "website": "https://www.mongodb.com",
+    "github": "https://github.com/mongodb/mongo"
+  },
+  "content": {
+    "headline": "Design Professional OG Images for MongoDB Projects",
+    "subheadline": "Create vibrant social cards for the leading NoSQL document database",
+    "introduction": "MongoDB has revolutionized data storage with its flexible document model, making it the most popular NoSQL database for modern applications. Supporting rich queries, powerful aggregation pipelines, and horizontal scaling, MongoDB powers applications handling everything from user profiles to real-time analytics. When sharing MongoDB tutorials, aggregation pipeline guides, schema design patterns, or Atlas cloud deployments, compelling OG images help your content reach database developers and increase engagement.\n\nOur MongoDB OG Image Generator features the iconic green leaf logo, themes optimized for JSON documents and aggregation pipelines, and templates perfect for showcasing MongoDB's document-oriented approach. Whether you're writing about aggregation frameworks, indexing strategies, replica sets, sharding, or Mongoose ODM integration, create images that resonate with the MongoDB community and stand out across social platforms.",
+    "useCases": [
+      {
+        "title": "Aggregation Tutorials",
+        "description": "Create compelling cover images for aggregation pipeline tutorials, $lookup joins, $group operations, and complex data transformation guides.",
+        "icon": "GitBranch"
+      },
+      {
+        "title": "Schema Design Patterns",
+        "description": "Generate professional cards for document modeling, embedding vs referencing, polymorphic schemas, and NoSQL design pattern tutorials.",
+        "icon": "Database"
+      },
+      {
+        "title": "ODM Integration",
+        "description": "Design engaging thumbnails for Mongoose tutorials, Prisma MongoDB support, or native driver usage with Node.js, Python, or Go.",
+        "icon": "Code"
+      },
+      {
+        "title": "Cloud & Performance",
+        "description": "Share MongoDB Atlas guides, performance optimization tips, index strategies, and scaling patterns with eye-catching social images.",
+        "icon": "Cloud"
+      }
+    ],
+    "features": [
+      {
+        "title": "Official MongoDB Branding",
+        "description": "Pre-loaded leaf logo with the signature green (#47A248) that matches official brand guidelines, instantly recognizable to NoSQL developers."
+      },
+      {
+        "title": "JSON Document Highlighting",
+        "description": "Beautiful syntax highlighting for MongoDB queries, JSON documents, aggregation pipelines, and JavaScript-based query operators."
+      },
+      {
+        "title": "Modern NoSQL Themes",
+        "description": "Curated themes that work perfectly for document structures, pipeline stages, and schema examples with excellent readability."
+      },
+      {
+        "title": "Full Stack Integration",
+        "description": "Easily add Node.js, Mongoose, Express, Next.js, or Docker icons to show your complete MongoDB application stack."
+      }
+    ],
+    "codeExample": {
+      "language": "javascript",
+      "filename": "aggregation.js",
+      "code": "// Aggregation pipeline for user analytics\ndb.orders.aggregate([\n  {\n    $match: {\n      status: 'completed',\n      createdAt: { $gte: new Date('2024-01-01') }\n    }\n  },\n  {\n    $group: {\n      _id: '$userId',\n      totalSpent: { $sum: '$amount' },\n      orderCount: { $sum: 1 }\n    }\n  },\n  {\n    $sort: { totalSpent: -1 }\n  },\n  { $limit: 10 }\n])",
+      "description": "A MongoDB aggregation pipeline for analyzing top customers by spending"
+    },
+    "faqs": [
+      {
+        "question": "How do I showcase aggregation pipelines effectively?",
+        "answer": "Use the 'Code Snippet' template with JavaScript highlighting for aggregation pipelines. Keep pipelines focused (3-5 stages) showing the most interesting operations. Format with clear stage separation. The highlighter beautifully renders MongoDB's $ operators and pipeline structure."
+      },
+      {
+        "question": "What template works best for schema design content?",
+        "answer": "For schema designs, use 'Code Snippet' to show example documents with embedded or referenced data. Alternatively, use 'Split' template - schema on one side, explanation of the pattern on the other. JSON highlighting makes document structures very readable."
+      },
+      {
+        "question": "Can I create images for Mongoose or Prisma content?",
+        "answer": "Absolutely! For Mongoose content, add MongoDB icon alongside Node.js/TypeScript. Show Mongoose schemas using TypeScript highlighting. For Prisma + MongoDB, use TypeScript for Prisma schema syntax. This helps viewers understand you're covering ODM integration."
+      },
+      {
+        "question": "How should I represent MongoDB Atlas cloud content?",
+        "answer": "For Atlas-specific content, use MongoDB branding and mention 'MongoDB Atlas' in your title. Consider adding cloud icons. Show Atlas-specific features like change streams, triggers, or search index configurations in your code examples."
+      }
+    ],
+    "relatedTechs": ["nodejs", "javascript", "nextjs", "typescript", "docker", "python"]
+  },
+  "preset": {
+    "template": "code-snippet",
+    "theme": "forest",
+    "sampleTitle": "Mastering MongoDB Aggregations",
+    "sampleSubtitle": "Build powerful data pipelines with $lookup and $group",
+    "sampleCode": "db.users.aggregate([\n  { $match: { active: true } },\n  { $group: {\n      _id: '$country',\n      count: { $sum: 1 }\n    }\n  }\n])"
+  },
+  "meta": {
+    "priority": 1,
+    "searchVolume": 2400,
+    "status": "published",
+    "createdAt": "2025-12-14",
+    "updatedAt": "2025-12-14"
+  }
+}

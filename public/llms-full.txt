@@ -1,0 +1,415 @@
+# Easton Tools OG Image Generator - Complete Documentation for LLMs
+
+> This is the full documentation file for AI assistants and LLM crawlers.
+> For a concise version, see: https://tools.eastondev.com/og-image/llms.txt
+
+## About OG Image Generator
+
+OG Image Generator is a free, open-source Open Graph image generator designed for developers, indie makers, bloggers, and content creators. It runs entirely in the browser with no server-side image processing, no required account, and no analytics scripts in the open-source version.
+
+### What is an OG Image?
+
+Open Graph images are the visual preview cards that appear when URLs are shared on social media platforms like Twitter, LinkedIn, Facebook, and Discord. They typically display at 1200×630 pixels and include a title, description, and visual elements.
+
+### Why Use OG Image Generator?
+
+1. **Content-Focused**: Templates designed for blog posts, product pages, documentation, newsletters, launches, and developer content
+2. **No Design Skills Needed**: Professional results with minimal effort
+3. **Privacy-First**: All processing happens in your browser
+4. **Free Forever**: No accounts, no payments, no limits
+5. **Shareable**: Save designs as URLs, share with teammates
+
+## Features in Detail
+
+### Templates (5 Types)
+
+1. **Code Snippet**
+   - macOS-style code window
+   - Syntax highlighting for 100+ languages
+   - Customizable window chrome colors
+   - Perfect for: tutorials, documentation, code sharing
+
+2. **Minimalist**
+   - Clean, typography-focused design
+   - Large title with subtle accents
+   - Icon support
+   - Perfect for: blog posts, announcements
+
+3. **Split**
+   - Two-column layout
+   - Icon/image on one side, text on other
+   - Gradient backgrounds
+   - Perfect for: product launches, comparisons
+
+4. **Banner**
+   - Full-width design
+   - Bold typography
+   - Background patterns
+   - Perfect for: events, major announcements
+
+5. **Quote**
+   - Testimonial-style layout
+   - Author attribution
+   - Elegant typography
+   - Perfect for: social proof, testimonials
+
+### Preview Formats
+
+| Format | Dimensions | Use Case |
+|--------|------------|----------|
+| OG Standard | 1200×630 | Facebook, LinkedIn, Discord |
+| Twitter | 1200×600 | Twitter/X cards |
+| LinkedIn | 1200×627 | LinkedIn posts |
+| Square | 1200×1200 | Instagram, Pinterest |
+
+### Customization Options
+
+- **Colors**: Solid colors, gradients (linear/radial), presets
+- **Typography**: Font size, weight, alignment
+- **Icons**: 2600+ tech icons from Simple Icons
+- **Backgrounds**: Solid, gradient, patterns, noise overlay
+- **Code**: Language selection, theme (One Dark Pro, etc.)
+- **Layout**: Padding, alignment, spacing
+
+### Export Options
+
+- **PNG**: Best quality, recommended for most uses
+- **JPEG**: Smaller file size, good for photographs
+- **WebP**: Modern format, excellent compression
+- **Quality**: Adjustable from 0.1 to 1.0
+- **Scale**: 1x, 2x, 3x for retina displays
+
+## Technology Stack
+
+### Frontend
+- Next.js 16 (App Router, Static Export)
+- React 19
+- TypeScript 5.x
+- Tailwind CSS 4
+
+### Libraries
+- Shiki: Syntax highlighting
+- html-to-image: Canvas export
+- Zustand + Zundo: State management with undo/redo
+- lz-string: URL compression for shareable links
+- Lucide React: UI icons
+- Simple Icons: Tech brand icons
+
+### Deployment
+- Static export (no server required)
+- Deployable to any static host
+- Default open-source deployment path: /
+- Official hosted version: https://tools.eastondev.com/og-image/
+
+## API / URL Parameters
+
+OG Image Generator supports URL parameters for pre-filling the editor:
+
+```
+https://tools.eastondev.com/og-image/?template=code-snippet&theme=one-dark-pro&title=Hello%20World&icon=react#editor
+```
+
+### Supported Parameters
+
+| Parameter | Values | Description |
+|-----------|--------|-------------|
+| template | code-snippet, minimalist, split, banner, quote | Template type |
+| theme | one-dark-pro, github-dark, etc. | Code theme |
+| title | string | Main title text |
+| subtitle | string | Subtitle text |
+| icon | string | Simple Icons slug |
+
+## Tech-Specific Pages
+
+OG Image Generator provides dedicated landing pages for 20 popular technologies, each with:
+- Pre-configured templates and color schemes
+- Sample code snippets
+- SEO-optimized content
+- Direct links to the editor with presets
+
+
+### React OG Image Generator
+
+URL: https://tools.eastondev.com/og-image/react/
+Category: Frontend
+
+Create professional OG images specifically designed for React projects. Features include:
+- Pre-configured React color scheme and branding
+- Sample code snippets in React
+- React icon integration
+- Optimized templates for React documentation and tutorials
+
+
+### Vue.js OG Image Generator
+
+URL: https://tools.eastondev.com/og-image/vue/
+Category: Frontend
+
+Create professional OG images specifically designed for Vue.js projects. Features include:
+- Pre-configured Vue.js color scheme and branding
+- Sample code snippets in Vue.js
+- Vue.js icon integration
+- Optimized templates for Vue.js documentation and tutorials
+
+
+### Next.js OG Image Generator
+
+URL: https://tools.eastondev.com/og-image/nextjs/
+Category: Frontend
+
+Create professional OG images specifically designed for Next.js projects. Features include:
+- Pre-configured Next.js color scheme and branding
+- Sample code snippets in Next.js
+- Next.js icon integration
+- Optimized templates for Next.js documentation and tutorials
+
+
+### Tailwind CSS OG Image Generator
+
+URL: https://tools.eastondev.com/og-image/tailwindcss/
+Category: Frontend
+
+Create professional OG images specifically designed for Tailwind CSS projects. Features include:
+- Pre-configured Tailwind CSS color scheme and branding
+- Sample code snippets in Tailwind CSS
+- Tailwind CSS icon integration
+- Optimized templates for Tailwind CSS documentation and tutorials
+
+
+### TypeScript OG Image Generator
+
+URL: https://tools.eastondev.com/og-image/typescript/
+Category: Language
+
+Create professional OG images specifically designed for TypeScript projects. Features include:
+- Pre-configured TypeScript color scheme and branding
+- Sample code snippets in TypeScript/JavaScript
+- TypeScript icon integration
+- Optimized templates for TypeScript documentation and tutorials
+
+
+### JavaScript OG Image Generator
+
+URL: https://tools.eastondev.com/og-image/javascript/
+Category: Language
+
+Create professional OG images specifically designed for JavaScript projects. Features include:
+- Pre-configured JavaScript color scheme and branding
+- Sample code snippets in TypeScript/JavaScript
+- JavaScript icon integration
+- Optimized templates for JavaScript documentation and tutorials
+
+
+### Python OG Image Generator
+
+URL: https://tools.eastondev.com/og-image/python/
+Category: Language
+
+Create professional OG images specifically designed for Python projects. Features include:
+- Pre-configured Python color scheme and branding
+- Sample code snippets in Python
+- Python icon integration
+- Optimized templates for Python documentation and tutorials
+
+
+### Go OG Image Generator
+
+URL: https://tools.eastondev.com/og-image/go/
+Category: Language
+
+Create professional OG images specifically designed for Go projects. Features include:
+- Pre-configured Go color scheme and branding
+- Sample code snippets in Go
+- Go icon integration
+- Optimized templates for Go documentation and tutorials
+
+
+### Rust OG Image Generator
+
+URL: https://tools.eastondev.com/og-image/rust/
+Category: Language
+
+Create professional OG images specifically designed for Rust projects. Features include:
+- Pre-configured Rust color scheme and branding
+- Sample code snippets in Rust
+- Rust icon integration
+- Optimized templates for Rust documentation and tutorials
+
+
+### Node.js OG Image Generator
+
+URL: https://tools.eastondev.com/og-image/nodejs/
+Category: Backend
+
+Create professional OG images specifically designed for Node.js projects. Features include:
+- Pre-configured Node.js color scheme and branding
+- Sample code snippets in Node.js
+- Node.js icon integration
+- Optimized templates for Node.js documentation and tutorials
+
+
+### GraphQL OG Image Generator
+
+URL: https://tools.eastondev.com/og-image/graphql/
+Category: Backend
+
+Create professional OG images specifically designed for GraphQL projects. Features include:
+- Pre-configured GraphQL color scheme and branding
+- Sample code snippets in GraphQL
+- GraphQL icon integration
+- Optimized templates for GraphQL documentation and tutorials
+
+
+### PostgreSQL OG Image Generator
+
+URL: https://tools.eastondev.com/og-image/postgresql/
+Category: Database
+
+Create professional OG images specifically designed for PostgreSQL projects. Features include:
+- Pre-configured PostgreSQL color scheme and branding
+- Sample code snippets in PostgreSQL
+- PostgreSQL icon integration
+- Optimized templates for PostgreSQL documentation and tutorials
+
+
+### MongoDB OG Image Generator
+
+URL: https://tools.eastondev.com/og-image/mongodb/
+Category: Database
+
+Create professional OG images specifically designed for MongoDB projects. Features include:
+- Pre-configured MongoDB color scheme and branding
+- Sample code snippets in MongoDB
+- MongoDB icon integration
+- Optimized templates for MongoDB documentation and tutorials
+
+
+### Redis OG Image Generator
+
+URL: https://tools.eastondev.com/og-image/redis/
+Category: Database
+
+Create professional OG images specifically designed for Redis projects. Features include:
+- Pre-configured Redis color scheme and branding
+- Sample code snippets in Redis
+- Redis icon integration
+- Optimized templates for Redis documentation and tutorials
+
+
+### Docker OG Image Generator
+
+URL: https://tools.eastondev.com/og-image/docker/
+Category: DevOps
+
+Create professional OG images specifically designed for Docker projects. Features include:
+- Pre-configured Docker color scheme and branding
+- Sample code snippets in Docker
+- Docker icon integration
+- Optimized templates for Docker documentation and tutorials
+
+
+### Kubernetes OG Image Generator
+
+URL: https://tools.eastondev.com/og-image/kubernetes/
+Category: DevOps
+
+Create professional OG images specifically designed for Kubernetes projects. Features include:
+- Pre-configured Kubernetes color scheme and branding
+- Sample code snippets in Kubernetes
+- Kubernetes icon integration
+- Optimized templates for Kubernetes documentation and tutorials
+
+
+### AWS OG Image Generator
+
+URL: https://tools.eastondev.com/og-image/aws/
+Category: Cloud
+
+Create professional OG images specifically designed for AWS projects. Features include:
+- Pre-configured AWS color scheme and branding
+- Sample code snippets in AWS
+- AWS icon integration
+- Optimized templates for AWS documentation and tutorials
+
+
+### Vercel OG Image Generator
+
+URL: https://tools.eastondev.com/og-image/vercel/
+Category: Cloud
+
+Create professional OG images specifically designed for Vercel projects. Features include:
+- Pre-configured Vercel color scheme and branding
+- Sample code snippets in Vercel
+- Vercel icon integration
+- Optimized templates for Vercel documentation and tutorials
+
+
+### GitHub OG Image Generator
+
+URL: https://tools.eastondev.com/og-image/github/
+Category: Tool
+
+Create professional OG images specifically designed for GitHub projects. Features include:
+- Pre-configured GitHub color scheme and branding
+- Sample code snippets in GitHub
+- GitHub icon integration
+- Optimized templates for GitHub documentation and tutorials
+
+
+### VS Code OG Image Generator
+
+URL: https://tools.eastondev.com/og-image/vscode/
+Category: Tool
+
+Create professional OG images specifically designed for VS Code projects. Features include:
+- Pre-configured VS Code color scheme and branding
+- Sample code snippets in VS Code
+- VS Code icon integration
+- Optimized templates for VS Code documentation and tutorials
+
+
+## Frequently Asked Questions
+
+### Is OG Image Generator free?
+Yes, completely free with no limitations. All processing happens in your browser.
+
+### Do I need an account?
+No account required. Designs are saved locally and can be shared via URL.
+
+### What image formats are supported?
+Export as PNG (recommended), JPEG, or WebP.
+
+### Can I use the images commercially?
+Yes, images you create are yours to use however you want.
+
+### Is my data private?
+Yes, everything runs in your browser. No data is sent to any server.
+
+### How do I save my designs?
+Click "Copy URL" to get a shareable link that encodes your entire design.
+
+## Structured Data
+
+OG Image Generator implements the following Schema.org structured data:
+
+- **WebApplication**: Tool description and features
+- **HowTo**: Step-by-step usage guide
+- **FAQPage**: Frequently asked questions
+- **BreadcrumbList**: Navigation structure
+- **SoftwareApplication**: For tech-specific pages
+
+## Links
+
+- Homepage: https://tools.eastondev.com/og-image/
+- Explore Templates: https://tools.eastondev.com/og-image/explore/
+- Sitemap: https://tools.eastondev.com/og-image/sitemap.xml
+- Robots.txt: https://tools.eastondev.com/og-image/robots.txt
+- Official Hosted Version: https://tools.eastondev.com/og-image/
+- More Developer Tools: https://tools.eastondev.com
+- Easton Dev Blog: https://eastondev.com/blog
+- Source: https://github.com/eastondev/og-image-generator
+
+## Version
+
+Last updated: 2026-06-24
+Generator version: 1.0.0

@@ -1,0 +1,72 @@
+{
+  "categories": [
+    {
+      "id": "frontend",
+      "name": "Frontend",
+      "description": "前端框架和库",
+      "slug": "frontend"
+    },
+    {
+      "id": "backend",
+      "name": "Backend",
+      "description": "后端框架和运行时",
+      "slug": "backend"
+    },
+    {
+      "id": "language",
+      "name": "Languages",
+      "description": "编程语言",
+      "slug": "language"
+    },
+    {
+      "id": "database",
+      "name": "Databases",
+      "description": "数据库",
+      "slug": "database"
+    },
+    {
+      "id": "devops",
+      "name": "DevOps",
+      "description": "DevOps 工具",
+      "slug": "devops"
+    },
+    {
+      "id": "cloud",
+      "name": "Cloud",
+      "description": "云平台",
+      "slug": "cloud"
+    },
+    {
+      "id": "tool",
+      "name": "Tools",
+      "description": "开发工具",
+      "slug": "tool"
+    }
+  ],
+  "phases": [
+    {
+      "phase": 1,
+      "description": "热门技术栈",
+      "targetCount": 20,
+      "techs": [
+        "react", "vue", "nextjs", "typescript", "javascript",
+        "python", "nodejs", "tailwindcss", "go", "rust",
+        "docker", "kubernetes", "postgresql", "mongodb", "redis",
+        "graphql", "aws", "vercel", "github", "vscode"
+      ]
+    },
+    {
+      "phase": 2,
+      "description": "次热门技术栈",
+      "targetCount": 30,
+      "techs": [
+        "angular", "svelte", "nuxt", "remix", "astro",
+        "java", "kotlin", "swift", "ruby", "php",
+        "mysql", "sqlite", "supabase", "firebase", "prisma",
+        "nginx", "terraform", "ansible", "jenkins", "gitlab",
+        "azure", "gcp", "cloudflare", "netlify", "railway",
+        "figma", "notion", "slack", "discord", "linear"
+      ]
+    }
+  ]
+}

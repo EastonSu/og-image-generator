@@ -1,0 +1,108 @@
+{
+  "id": "typescript",
+  "slug": "typescript",
+  "seo": {
+    "title": "TypeScript OG Image Generator - Create Social Cards for TS Projects",
+    "description": "Generate professional Open Graph images for TypeScript projects. Create stunning social cards with TS logo, type-safe code snippets, and modern themes.",
+    "keywords": [
+      "typescript og image generator",
+      "typescript social card",
+      "ts open graph image",
+      "typescript twitter card",
+      "typescript meta image"
+    ]
+  },
+  "tech": {
+    "name": "TypeScript",
+    "fullName": "TypeScript",
+    "category": "language",
+    "icon": "typescript",
+    "color": "#3178C6",
+    "website": "https://www.typescriptlang.org",
+    "github": "https://github.com/microsoft/TypeScript"
+  },
+  "content": {
+    "headline": "Create Professional OG Images for TypeScript Projects",
+    "subheadline": "Generate type-safe social cards that showcase your TypeScript expertise",
+    "introduction": "TypeScript has transformed JavaScript development by bringing static typing, enhanced IDE support, and improved code maintainability to the ecosystem. As the language of choice for large-scale applications, TypeScript content consistently attracts engaged developer audiences. Whether you're writing about advanced type gymnastics, sharing utility types, explaining generics, or announcing TypeScript library releases, a professional OG image helps your content stand out. Our TypeScript OG Image Generator features the distinctive blue TypeScript branding, superior syntax highlighting for complex type definitions, and templates designed to showcase the elegance of type-safe code. From beginner-friendly type tutorials to advanced conditional types, create images that capture the sophistication TypeScript developers expect.",
+    "useCases": [
+      {
+        "title": "Type System Tutorials",
+        "description": "Create engaging covers for articles explaining generics, utility types, conditional types, mapped types, and other TypeScript type system features.",
+        "icon": "Code"
+      },
+      {
+        "title": "Library Documentation",
+        "description": "Generate professional images for TypeScript library documentation, API references, and type definition packages (@types) announcements.",
+        "icon": "Library"
+      },
+      {
+        "title": "Migration Guides",
+        "description": "Design compelling graphics for JavaScript to TypeScript migration guides, helping teams understand the benefits of adopting TypeScript.",
+        "icon": "ArrowRightLeft"
+      },
+      {
+        "title": "Best Practices Content",
+        "description": "Share TypeScript configuration tips, strict mode recommendations, and code organization patterns with visually appealing social cards.",
+        "icon": "CheckCircle"
+      }
+    ],
+    "features": [
+      {
+        "title": "TypeScript Blue Branding",
+        "description": "Authentic TypeScript blue (#3178C6) color scheme that matches official branding, making your content instantly recognizable to TS developers."
+      },
+      {
+        "title": "Advanced Type Highlighting",
+        "description": "Superior syntax highlighting that properly renders complex type expressions, generics, conditional types, and infer keywords beautifully."
+      },
+      {
+        "title": "Interface & Type Showcases",
+        "description": "Templates optimized for displaying TypeScript interfaces, type aliases, and complex type definitions in a readable, professional format."
+      },
+      {
+        "title": "Full-Stack TS Support",
+        "description": "Add icons for frameworks that leverage TypeScript like Next.js, NestJS, tRPC, Prisma, or Zod to show your complete type-safe stack."
+      }
+    ],
+    "codeExample": {
+      "language": "typescript",
+      "filename": "types.ts",
+      "code": "type DeepPartial<T> = T extends object\n  ? { [P in keyof T]?: DeepPartial<T[P]> }\n  : T\n\ninterface User {\n  id: string\n  profile: {\n    name: string\n    email: string\n    settings: {\n      theme: 'light' | 'dark'\n      notifications: boolean\n    }\n  }\n}\n\ntype PartialUser = DeepPartial<User>",
+      "description": "A recursive DeepPartial utility type demonstrating advanced TypeScript patterns"
+    },
+    "faqs": [
+      {
+        "question": "How do I showcase complex TypeScript types effectively?",
+        "answer": "For complex types, use our 'Code Snippet' template with the GitHub Dark or One Dark theme - these provide excellent contrast for type keywords. Keep type definitions focused (10-15 lines max) and use meaningful names. Consider breaking down very complex types into smaller, digestible examples."
+      },
+      {
+        "question": "Can I show TypeScript with React/Vue/Node examples?",
+        "answer": "Absolutely! Our syntax highlighter supports .tsx, .ts, and framework-specific TypeScript patterns. Add the relevant framework icon as a secondary icon to indicate the context. The highlighting will correctly render JSX types, Vue composition API types, or Node.js type imports."
+      },
+      {
+        "question": "What about TypeScript configuration content?",
+        "answer": "For tsconfig.json or TypeScript configuration content, use the JSON language setting with the 'typescript' icon. This properly highlights configuration files while maintaining the TypeScript branding. Great for strict mode guides and compiler option explanations."
+      },
+      {
+        "question": "How do I represent @types packages or DefinitelyTyped content?",
+        "answer": "For type definition content, combine the TypeScript icon with the npm icon as secondary. Use a code example showing declare module or interface augmentation patterns. The 'Minimalist' template works well for package announcements."
+      }
+    ],
+    "relatedTechs": ["react", "nodejs", "nextjs", "javascript", "vue", "postgresql"]
+  },
+  "preset": {
+    "template": "code-snippet",
+    "theme": "ocean",
+    "sampleTitle": "Advanced TypeScript Patterns",
+    "sampleSubtitle": "Master the type system with practical examples",
+    "sampleCode": "type Result<T, E = Error> = \n  | { success: true; data: T }\n  | { success: false; error: E }\n\nfunction tryCatch<T>(\n  fn: () => T\n): Result<T> {\n  try {\n    return { success: true, data: fn() }\n  } catch (error) {\n    return { success: false, error }\n  }\n}"
+  },
+  "meta": {
+    "priority": 1,
+    "searchVolume": 2100,
+    "status": "published",
+    "createdAt": "2025-12-14",
+    "updatedAt": "2025-12-14"
+  }
+}

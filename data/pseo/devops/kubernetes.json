@@ -1,0 +1,108 @@
+{
+  "id": "kubernetes",
+  "slug": "kubernetes",
+  "seo": {
+    "title": "Kubernetes OG Image Generator - Create Social Cards for K8s Projects",
+    "description": "Generate professional Open Graph images for Kubernetes projects. Create stunning social cards with K8s logo, manifests, and orchestration themes.",
+    "keywords": [
+      "kubernetes og image generator",
+      "kubernetes social card",
+      "k8s open graph",
+      "kubernetes twitter card",
+      "k8s meta image"
+    ]
+  },
+  "tech": {
+    "name": "Kubernetes",
+    "fullName": "Kubernetes",
+    "category": "devops",
+    "icon": "kubernetes",
+    "color": "#326CE5",
+    "website": "https://kubernetes.io",
+    "github": "https://github.com/kubernetes/kubernetes"
+  },
+  "content": {
+    "headline": "Design Professional OG Images for Kubernetes Projects",
+    "subheadline": "Create powerful social cards for container orchestration at scale",
+    "introduction": "Kubernetes has become the industry standard for container orchestration, enabling organizations to deploy, scale, and manage containerized applications across clusters of machines. Born at Google and now a CNCF graduated project, Kubernetes powers production infrastructure for companies of all sizes, from startups to Fortune 500 enterprises. When sharing Kubernetes tutorials, deployment strategies, service mesh guides, or cluster management insights, professional OG images help attract DevOps engineers and SREs while boosting content engagement.\n\nOur Kubernetes OG Image Generator features the iconic blue ship wheel logo, themes optimized for YAML manifests and architecture diagrams, and templates perfect for showcasing deployments, services, and orchestration patterns. Whether you're writing about Helm charts, Ingress configurations, StatefulSets, monitoring with Prometheus, or multi-cluster strategies, create images that resonate with the cloud-native community and stand out in technical feeds.",
+    "useCases": [
+      {
+        "title": "Deployment Patterns",
+        "description": "Create compelling cover images for deployment strategies, rolling updates, blue-green deployments, and canary release tutorials.",
+        "icon": "Rocket"
+      },
+      {
+        "title": "Manifest Tutorials",
+        "description": "Generate professional cards for writing Deployments, Services, ConfigMaps, Secrets, and other Kubernetes resource configurations.",
+        "icon": "FileCode"
+      },
+      {
+        "title": "Cluster Management",
+        "description": "Design engaging thumbnails for cluster setup guides, resource management, autoscaling, and production operation best practices.",
+        "icon": "Server"
+      },
+      {
+        "title": "Cloud Native Tools",
+        "description": "Share Helm, Istio, Prometheus, ArgoCD integration guides and cloud-native ecosystem tutorials with eye-catching social images.",
+        "icon": "Package"
+      }
+    ],
+    "features": [
+      {
+        "title": "Official Kubernetes Branding",
+        "description": "Pre-loaded ship wheel logo with the signature blue (#326CE5) that matches official brand guidelines, instantly recognizable to cloud-native professionals."
+      },
+      {
+        "title": "YAML Manifest Support",
+        "description": "Clean highlighting for Kubernetes YAML manifests including Deployments, Services, Ingress, StatefulSets, and custom resources."
+      },
+      {
+        "title": "Cloud Native Themes",
+        "description": "Curated themes designed for infrastructure-as-code, manifest definitions, and technical cloud-native content with excellent readability."
+      },
+      {
+        "title": "Ecosystem Integration",
+        "description": "Easily add Docker, Helm, Prometheus, Istio, or cloud provider icons to show your complete Kubernetes infrastructure stack."
+      }
+    ],
+    "codeExample": {
+      "language": "yaml",
+      "filename": "deployment.yaml",
+      "code": "apiVersion: apps/v1\nkind: Deployment\nmetadata:\n  name: web-app\nspec:\n  replicas: 3\n  selector:\n    matchLabels:\n      app: web\n  template:\n    metadata:\n      labels:\n        app: web\n    spec:\n      containers:\n      - name: app\n        image: myapp:v1.0\n        ports:\n        - containerPort: 8080\n        resources:\n          limits:\n            memory: \"512Mi\"\n            cpu: \"500m\"",
+      "description": "A Kubernetes Deployment manifest with resource limits and multi-replica configuration"
+    },
+    "faqs": [
+      {
+        "question": "How do I showcase Kubernetes manifests effectively?",
+        "answer": "Use the 'Code Snippet' template with YAML syntax highlighting. Show focused examples (Deployment, Service, or Ingress) rather than multiple resources. Keep manifests concise (15-20 lines) highlighting the most important configurations. The highlighter beautifully renders YAML structure and keys."
+      },
+      {
+        "question": "What template works best for architecture content?",
+        "answer": "For architecture discussions, use the 'Banner' or 'Minimalist' template with descriptive titles about your pattern (e.g., 'Microservices on Kubernetes'). Add relevant icons (K8s + cloud provider + database). For showing specific resources, use 'Code Snippet' with YAML manifests."
+      },
+      {
+        "question": "Can I create images for Helm chart tutorials?",
+        "answer": "Absolutely! While Helm doesn't have a simple-icons entry, use Kubernetes branding prominently and mention 'Helm' in your title. Show Helm chart templates (YAML with Go templating) or values.yaml files. This helps viewers understand you're covering Helm-specific packaging."
+      },
+      {
+        "question": "How should I represent service mesh or Istio content?",
+        "answer": "For service mesh content, add Istio or relevant icons alongside Kubernetes. Show virtual service or gateway configurations using YAML highlighting. Mention the specific tool (Istio, Linkerd) clearly in your title so viewers know the context."
+      }
+    ],
+    "relatedTechs": ["docker", "aws", "vercel", "nodejs", "postgresql", "python"]
+  },
+  "preset": {
+    "template": "code-snippet",
+    "theme": "ocean",
+    "sampleTitle": "Deploying to Kubernetes",
+    "sampleSubtitle": "Production-ready manifests for scalable apps",
+    "sampleCode": "apiVersion: v1\nkind: Service\nmetadata:\n  name: web-service\nspec:\n  selector:\n    app: web\n  ports:\n  - port: 80\n    targetPort: 8080\n  type: LoadBalancer"
+  },
+  "meta": {
+    "priority": 1,
+    "searchVolume": 2500,
+    "status": "published",
+    "createdAt": "2025-12-14",
+    "updatedAt": "2025-12-14"
+  }
+}
